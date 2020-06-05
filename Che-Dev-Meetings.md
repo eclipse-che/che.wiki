@@ -7,7 +7,7 @@ It's open to anyone interested. You don't need to have a long history with Che t
 These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A00+AM+PST). You can be part of the meeting (mic + chat + video cam) with [BlueJeans](https://bluejeans.com/2488406763). Chat link updated 18-Mar-19. Calendar [link](https://calendar.google.com/event?action=TEMPLATE&tmeid=ZzM3azNrMDRtYnBwZm1kbzRpcDMwN3RycWxfMjAyMDA2MDFUMTQwMDAwWiBzdW5peEBzdW5peC5vcmc&tmsrc=sunix%40sunix.org&scp=ALL).
 
 # Next meeting 8-June-2020
-The next Che dev meeting will take place on Monday May 8th 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1duuavOXVAJNbzU8nIltraDKx5YH2Z34Qwx7AeLnhhzU/edit?usp=sharing)
+The next Che dev meeting will take place on Monday June 8th 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1duuavOXVAJNbzU8nIltraDKx5YH2Z34Qwx7AeLnhhzU/edit?usp=sharing)
 
 # 25-May-2020
 ## Agenda:
