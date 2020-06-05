@@ -14,6 +14,7 @@ The next Che dev meeting will take place on Monday May 8th 2020. You are welcome
 1. Should we allow users to have no-TLS mode in Eclipse Che deployed to minikube | openshift? https://github.com/eclipse/che/issues/16302 (Dmytro)
 
 Recording
+https://youtu.be/OW27UHEiuWc
 
 Minutes: [Google Doc](https://docs.google.com/document/d/e/2PACX-1vT-7CUPsXDUVDnclbLW_IoIOv1TMPozm42j6HB8J2WSO2cVcg26Rsm1VBClqQ-gtig0X3WclY0sZ8gz/pub)
 
