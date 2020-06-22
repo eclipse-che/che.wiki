@@ -6,8 +6,21 @@ It's open to anyone interested. You don't need to have a long history with Che t
 ## When and Where ##
 These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A00+AM+PST). You can be part of the meeting (mic + chat + video cam) with [BlueJeans](https://bluejeans.com/2488406763). Chat link updated 18-Mar-19. Calendar [link](https://calendar.google.com/event?action=TEMPLATE&tmeid=ZzM3azNrMDRtYnBwZm1kbzRpcDMwN3RycWxfMjAyMDA2MDFUMTQwMDAwWiBzdW5peEBzdW5peC5vcmc&tmsrc=sunix%40sunix.org&scp=ALL).
 
-# Next meeting 22-June-2020
-The next Che dev meeting will take place on Monday June 22th 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1duuavOXVAJNbzU8nIltraDKx5YH2Z34Qwx7AeLnhhzU/edit?usp=sharing)
+# Next meeting 29-June-2020
+The next Che dev meeting will take place on Monday June 29th 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1duuavOXVAJNbzU8nIltraDKx5YH2Z34Qwx7AeLnhhzU/edit?usp=sharing)
+
+# 22-June-2020
+## Agenda
+1. Che server Java 8 sources compatibility https://github.com/eclipse/che/pull/17194 (Sergii Kabashniuk)
+2. GSoC - Coediting weekly update (Rijul/Sun)
+3. Question: do we have a guide/doc to contribute to https://github.com/che-dockerfiles? (how/who to ask to push to quay.io, create a repo etc ….) (Sun).
+4. https://paris2020.hack-commit-pu.sh/ virtual next saturday: who would like to help me? (Sun)
+5. Using an OCI registry as a Devfile registry (Mario)
+6. Che-docs move to Antora. Discover it on Hosted Che: https://che.openshift.io/factory?url=https://github.com/themr0c/che-docs/tree/antora (Fabrice)
+
+Recording:
+
+Minutes: [Google Doc](https://docs.google.com/document/d/e/2PACX-1vT8ETpZjID3NrL5PULFNbX3qLU2fJWVze9V0kKgtSJvCmSugw4qoJF4TF1m6FK3lYAjOCYHa57jeuyB/pub)
 
 # 15-June-2020
 ## Agenda
