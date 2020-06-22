@@ -6,8 +6,20 @@ It's open to anyone interested. You don't need to have a long history with Che t
 ## When and Where ##
 These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A00+AM+PST). You can be part of the meeting (mic + chat + video cam) with [BlueJeans](https://bluejeans.com/2488406763). Chat link updated 18-Mar-19. Calendar [link](https://calendar.google.com/event?action=TEMPLATE&tmeid=ZzM3azNrMDRtYnBwZm1kbzRpcDMwN3RycWxfMjAyMDA2MDFUMTQwMDAwWiBzdW5peEBzdW5peC5vcmc&tmsrc=sunix%40sunix.org&scp=ALL).
 
-# Next meeting 15-June-2020
-The next Che dev meeting will take place on Monday June 15th 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1duuavOXVAJNbzU8nIltraDKx5YH2Z34Qwx7AeLnhhzU/edit?usp=sharing)
+# Next meeting 22-June-2020
+The next Che dev meeting will take place on Monday June 22th 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1duuavOXVAJNbzU8nIltraDKx5YH2Z34Qwx7AeLnhhzU/edit?usp=sharing)
+
+# 15-June-2020
+## Agenda
+1. Weekly update: GSoC live collaboration (Rijul/Sun) (moved to last topic)
+2. Che server runtime Java 11 (Sergii Kabashniuk)
+3. Single User Eclipse Che - does the community need it? (Dmytro Nochevnov)
+4. Team updates
+
+Recording
+https://youtu.be/UyJUP6dS43Y
+
+Minutes: [Google Doc](https://docs.google.com/document/d/e/2PACX-1vQ6VDF92uQWGnFSyLVw7ZyXQ4DHR9aTnhX_wt13SK39vHQx-fOsO_fHEKSqw64jGxhZP9uEOoRsI6Qf/pub)
 
 # 8-June-2020
 ## Agenda:
@@ -17,7 +29,7 @@ The next Che dev meeting will take place on Monday June 15th 2020. You are welco
 4. Factory URL params/Branch inference (Jay Flowers)
 
 Recording
-
+https://youtu.be/2qE-uLHj1ws
 
 Minutes: [Google Doc](https://docs.google.com/document/d/e/2PACX-1vR4KVrPCSA4Pir-KFHCAiXhg8eCfvEmhJbw3cvcT0nQTWrAFp8w3G8-je6IIIUCp7U6P4ziJyuAXFOT/pub)
 
