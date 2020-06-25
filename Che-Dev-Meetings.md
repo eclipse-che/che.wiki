@@ -18,7 +18,7 @@ The next Che dev meeting will take place on Monday June 29th 2020. You are welco
 5. Using an OCI registry as a Devfile registry (Mario)
 6. Che-docs move to Antora. Discover it on Hosted Che: https://che.openshift.io/factory?url=https://github.com/themr0c/che-docs/tree/antora (Fabrice)
 
-Recording:
+Recording: https://youtu.be/3luHdXNHQok
 
 Minutes: [Google Doc](https://docs.google.com/document/d/e/2PACX-1vT8ETpZjID3NrL5PULFNbX3qLU2fJWVze9V0kKgtSJvCmSugw4qoJF4TF1m6FK3lYAjOCYHa57jeuyB/pub)
 
