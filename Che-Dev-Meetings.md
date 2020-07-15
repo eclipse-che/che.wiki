@@ -22,6 +22,16 @@ Recording: https://youtu.be/VZCvi6kOg4k
 
 Minutes: [Google Doc](https://docs.google.com/document/u/2/d/e/2PACX-1vTWTHS8S6go0SSb7-f_b9MDcw9LzJEiXgGW6OG3Na49sMpYEqe5yC6c2WUN8OyudpInIhiLRWu2kApZ/pub)
 
+# 6-July-2020
+## Agenda
+1. Default image pulling strategy (Sergii Kabashniuk)
+2. Automatic stale issue closing in GitHub (Eric Williams)
+3. Co-editing GSoC weekly update (Rijul Saini)
+
+Recording: https://youtu.be/DEr1Mr2172E
+
+Minutes: [Google Doc](https://docs.google.com/document/u/2/d/e/2PACX-1vQXHUY_TkcWVfeTXtCSyuRGzM3kbae1vqBBJ-9baqAVoJTftvOSGhyRLtBvkLK2yfkGOA2a0XHoRqcF/pub)
+
 # 22-June-2020
 ## Agenda
 1. Che server Java 8 sources compatibility https://github.com/eclipse/che/pull/17194 (Sergii Kabashniuk)
