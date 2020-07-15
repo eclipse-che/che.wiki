@@ -11,12 +11,10 @@ The next Che dev meeting will take place on Monday July 20th 2020. You are welco
 
 # 13-July-2020
 ## Agenda
-1. Rest API methods with WorkspaceConfig deprecation.
+1. Rest API methods with WorkspaceConfig deprecation. (Sergii Kabashniuk)
     - Persistent Factory API
     - Workspace API with WorkspaceConfig
     - Project API
-   (Sergii Kabashniuk)
-
 2. Didact … what’s next ? https://github.com/eclipse/che-plugin-registry/pull/459#issue comment-653563781 (Sun)
 3. The fixed ‘eclipse-che’ namespace for the Eclipse Che deployment via operatorHub and chectl #17187 (Ilya)
 
