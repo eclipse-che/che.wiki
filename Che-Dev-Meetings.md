@@ -32,6 +32,17 @@ Recording: https://youtu.be/DEr1Mr2172E
 
 Minutes: [Google Doc](https://docs.google.com/document/u/2/d/e/2PACX-1vQXHUY_TkcWVfeTXtCSyuRGzM3kbae1vqBBJ-9baqAVoJTftvOSGhyRLtBvkLK2yfkGOA2a0XHoRqcF/pub)
 
+# 29-June-2020
+## Agenda
+1. How to run a Spring Web MVC project using Eclipse Che We are planning to use Eclipse Che for our organization (200+ employees) and we are currently using Netbeans IDE. (Sohel Shaikh)
+2. Does external DB requires external keycloak - https://github.com/eclipse/che-docs/pull/1283 ? (Ilya Buziuk)
+3. Che-in-Che devfile not up to date? https://github.com/eclipse/che-theia/tree/master/devfiles (Sun)
+4. Co-editing GSoC weekly update (Rijul)
+
+Recording: https://youtu.be/wFHgD47LGN8
+
+Minutes: [Google Doc](https://docs.google.com/document/u/2/d/e/2PACX-1vRnmm8WLIET9auAfFgPEF354HPjEFzRmuu8VXDN9SJlFD7W0hcs7BQJtHHk5i2MKvk8t-wQbmxVIxkP/pub)
+
 # 22-June-2020
 ## Agenda
 1. Che server Java 8 sources compatibility https://github.com/eclipse/che/pull/17194 (Sergii Kabashniuk)
