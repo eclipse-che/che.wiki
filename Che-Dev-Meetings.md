@@ -9,6 +9,20 @@ These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.c
 # Next meeting 20-July-2020
 The next Che dev meeting will take place on Monday July 20th 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1duuavOXVAJNbzU8nIltraDKx5YH2Z34Qwx7AeLnhhzU/edit?usp=sharing)
 
+# 13-July-2020
+## Agenda
+1. Rest API methods with WorkspaceConfig deprecation.
+    - Persistent Factory API
+    - Workspace API with WorkspaceConfig
+    - Project API
+   (Sergii Kabashniuk)
+
+2. Didact … what’s next ? https://github.com/eclipse/che-plugin-registry/pull/459#issue comment-653563781 (Sun)
+3. The fixed ‘eclipse-che’ namespace for the Eclipse Che deployment via operatorHub and chectl #17187 (Ilya)
+
+Recording: https://youtu.be/VZCvi6kOg4k
+
+Minutes: [Google Doc](https://docs.google.com/document/u/2/d/e/2PACX-1vTWTHS8S6go0SSb7-f_b9MDcw9LzJEiXgGW6OG3Na49sMpYEqe5yC6c2WUN8OyudpInIhiLRWu2kApZ/pub)
 
 # 22-June-2020
 ## Agenda
