@@ -6,8 +6,19 @@ It's open to anyone interested. You don't need to have a long history with Che t
 ## When and Where ##
 These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A00+AM+PST). You can be part of the meeting (mic + chat + video cam) with [BlueJeans](https://bluejeans.com/2488406763). Chat link updated 18-Mar-19. Calendar [link](https://calendar.google.com/event?action=TEMPLATE&tmeid=ZzM3azNrMDRtYnBwZm1kbzRpcDMwN3RycWxfMjAyMDA2MDFUMTQwMDAwWiBzdW5peEBzdW5peC5vcmc&tmsrc=sunix%40sunix.org&scp=ALL).
 
-# Next meeting 27-July-2020
-The next Che dev meeting will take place on Monday July 27th 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1duuavOXVAJNbzU8nIltraDKx5YH2Z34Qwx7AeLnhhzU/edit?usp=sharing)
+# Next meeting 3-August-2020
+The next Che dev meeting will take place on Monday August 3rd 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1duuavOXVAJNbzU8nIltraDKx5YH2Z34Qwx7AeLnhhzU/edit?usp=sharing)
+
+# 27-July-2020
+## Agenda
+1. Welcome to Brian King (Brian King/Sun)
+2. Eradicate problematic language (Florent)
+3. Definition of done / New PR template (Florent)
+4. 7.16.0 is still not available in the community operators - https://github.com/operator-framework/community-operators/pull/2016#issuecomment-662403813 (Ilya)
+
+Recording: https://youtu.be/pnNrgYbR-O0
+
+Minutes: [Google Doc](https://docs.google.com/document/d/e/2PACX-1vRG80lR9qyZONeRXntMXDEyqPyjoNHKwZpAHCy5f-jagaNOrVnfhtkngcLiKxZ1uxHascD4pwx5gsSK/pub)
 
 # 20-July-2020
 ## Agenda
