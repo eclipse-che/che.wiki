@@ -15,7 +15,7 @@ The next Che dev meeting will take place on Monday August 10th 2020. You are wel
 2. Golang apps CI/CD, Github action with multi-CPU architecture support and multi docker file support. Example https://github.com/che-incubator/configbump/pull/5 (Sergii Kabashniuk)
 3. CoEditing - GSoC update (Rijul/Sun)
 
-Recording: 
+Recording: https://youtu.be/4iII9Sd74Dw
 
 Minutes: [Google Doc](https://docs.google.com/document/u/2/d/e/2PACX-1vTig3GTIzDeZV9ZL9H5pp6stt9uYcXfMp741hkTq_2FCep2xBUjR921eC4D3YiZ678Zeg97MTu7osAC/pub)
 
