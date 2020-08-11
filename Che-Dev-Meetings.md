@@ -10,7 +10,7 @@ These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.c
 The next Che dev meeting will take place on Monday August 17th 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1duuavOXVAJNbzU8nIltraDKx5YH2Z34Qwx7AeLnhhzU/edit?usp=sharing)
 # 10-August-2020
 ## Agenda
-Team updates
+1. Team updates
 
 Recording: https://youtu.be/bgtsbB4u_AE
 
