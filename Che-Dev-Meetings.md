@@ -6,8 +6,22 @@ It's open to anyone interested. You don't need to have a long history with Che t
 ## When and Where ##
 These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A00+AM+PST). You can be part of the meeting (mic + chat + video cam) with [BlueJeans](https://bluejeans.com/2488406763). Chat link updated 18-Mar-19. Calendar [link](https://calendar.google.com/event?action=TEMPLATE&tmeid=ZzM3azNrMDRtYnBwZm1kbzRpcDMwN3RycWxfMjAyMDA2MDFUMTQwMDAwWiBzdW5peEBzdW5peC5vcmc&tmsrc=sunix%40sunix.org&scp=ALL).
 
-# Next meeting 31-August-2020
-The next Che dev meeting will take place on Monday August 31st 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1duuavOXVAJNbzU8nIltraDKx5YH2Z34Qwx7AeLnhhzU/edit?usp=sharing)
+# Next meeting 7-September-2020
+The next Che dev meeting will take place on Monday September 7th 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1duuavOXVAJNbzU8nIltraDKx5YH2Z34Qwx7AeLnhhzU/edit?usp=sharing)
+
+# 31-August-2020
+## Agenda
+1. Poll renaming ws-master https://twitter.com/eclipse_che/status/1295668455354630144 (Sun)
+2. Removed WorkspaceConfig related REST API  && Java 11 features for Che server in 7.19 (Sergii Kabashniuk)
+3. Doc links in chectl / crwctl projects
+4. PR to fix doc links: #chectl (Anatolii)
+5. Docs now built using Antora (Fabrice)
+6. we have missing files in our ‘contribute’ badges https://che.openshift.io/factory/resources/factory-contribute.svg  any idea what’s wrong? (Sun)
+7. Introduce the preferable order for top-level Devfile fields https://github.com/eclipse/che/issues/17726 (Serhii)
+
+Recording: https://youtu.be/dn7400XKH9o
+
+Minutes: [Google Doc](https://docs.google.com/document/u/2/d/e/2PACX-1vQkYAzaAWg9I1sx6bmw4pua53vTFkuUvsxWMCMg8OBDzVzbsZ1ih3Gi16fAKPqOvf1tLAFCuWJU8uo3/pub)
 
 # 24-August-2020
 No meeting.
