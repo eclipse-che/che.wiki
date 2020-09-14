@@ -18,13 +18,17 @@
 
 ## After the Che Dev Meeting
 
-### Update the [Che Dev Meetings wiki page](https://github.com/eclipse/che/wiki/Che-Dev-Meetings)
+### Archive the meeting doc
 
+1. Make a copy of the google doc into this [archived gdrive folder](https://drive.google.com/drive/folders/1C6R5TBPwW2FOa7OiXb6almmwv8uCpfsr?usp=sharing), publish the doc and copy the link to the meeting google doc `Archived community call notes and minutes` section.
+2. Update the meeting google doc with the next meeting date and time
+3. Update the meeting google doc replacing sections Topics, Attendees, etc. with the topics in this [template gdoc](https://docs.google.com/document/d/18M8ND165sxo0IkfeblVn64B6eVxIOoaKp7AmDqMJSe0/edit?usp=sharing)
+
+
+### Update the [Che Dev Meetings wiki page](https://github.com/eclipse/che/wiki/Che-Dev-Meetings)
 1. Create a section for the most recent meeting
 2. Include the plain text agenda items from the Google Doc in the Agenda section
-3. Link to agenda and minutes in Google Docs
-4. Create a copy of the previous Che Dev Meeting agenda, using a public Google account to allow sharing and editing outside of the enterprise organization, and link to it in the "Next meeting" section
-5. Update the meeting date for the next meeting
+3. Link to agenda and minutes with the archived Google Docs of the previous meeting
 
 ### Managing meeting video
 
