@@ -22,7 +22,7 @@
 
 1. Make a copy of the google doc into this [archived gdrive folder](https://drive.google.com/drive/folders/1C6R5TBPwW2FOa7OiXb6almmwv8uCpfsr?usp=sharing), publish the doc and copy the link to the meeting google doc `Archived community call notes and minutes` section.
 2. Update the meeting google doc with the next meeting date and time
-3. Update the meeting google doc replacing sections Topics, Attendees, etc. with the topics in this [template gdoc](https://docs.google.com/document/d/18M8ND165sxo0IkfeblVn64B6eVxIOoaKp7AmDqMJSe0/edit?usp=sharing)
+3. Update the meeting google doc replacing sections Topics, Attendees, etc. with the sections from this [template gdoc](https://docs.google.com/document/d/18M8ND165sxo0IkfeblVn64B6eVxIOoaKp7AmDqMJSe0/edit?usp=sharing)
 
 
 ### Update the [Che Dev Meetings wiki page](https://github.com/eclipse/che/wiki/Che-Dev-Meetings)
