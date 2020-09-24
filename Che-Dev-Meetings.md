@@ -6,8 +6,14 @@ It's open to anyone interested. You don't need to have a long history with Che t
 ## When and Where ##
 These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A00+AM+PST). You can be part of the meeting (mic + chat + video cam) with [BlueJeans](https://bluejeans.com/2488406763). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). Please reach [sunix](https://mattermost.eclipse.org/eclipse/messages/@sunix) in Mattermost to be added to the calendar event. [ical](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics)
 
-# Next meeting 21-September-2020
-The next Che dev meeting will take place on Monday September 21st 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting 28-September-2020
+The next Che dev meeting will take place on Monday September 28th 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+
+# 21-September-2020
+## Agenda
+1. Team updates
+
+Minutes: [Google doc](https://docs.google.com/document/u/2/d/e/2PACX-1vRfmvByc7jBr4bc1xOT0k-coqV8KqwyGvK_1RLEuOBLJ-FPpnuOvY66BMgWHbe-MEtEKFNFzIMf-XVL/pub)
 
 # 14-September-2020
 ## Agenda
