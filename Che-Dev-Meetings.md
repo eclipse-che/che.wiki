@@ -6,8 +6,35 @@ It's open to anyone interested. You don't need to have a long history with Che t
 ## When and Where ##
 These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A00+AM+PST). You can be part of the meeting (mic + chat + video cam) with [BlueJeans](https://bluejeans.com/2488406763). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). Please reach [sunix](https://mattermost.eclipse.org/eclipse/messages/@sunix) in Mattermost to be added to the calendar event. [ical](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics)
 
-# Next meeting 26-October-2020
-The next Che dev meeting will take place on Monday October 26th 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting 23-November-2020
+The next Che dev meeting will take place on Monday, November 23th, 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+
+# 16-November-2020
+## Agenda
+1. List of images for airgap / image puller: a task for chectl? https://github.com/eclipse/che/issues/18378 (Fabrice Flore-Thébault)
+2. Deprecation announcement for ssh key service, image pull secrets in user’s profile (Sergii Kabashniuk)
+3. Promote Dashboard Next https://github.com/eclipse/che/issues/18348 (Serhii Leshchenko)
+
+# 9-November-2020
+## Agenda
+1. Remove regular team updates (Artem)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vQXXNdXn7Sbm9g6G2zUPQjjKVbkMqDFnDs6aslfqp0WUXnZfTilckrBH7QTHuERihy-ENK-r2IDZF7k/pub)
+
+# 2-November-2020
+## Agenda
+1. Separate issue severity and priority into two separate labeling schemes https://github.com/eclipse/che/issues/18160 (Eric)
+2. Happy Path test PR check workflow changes related to rerun of tests (Dmytro)
+3. https://github.com/eclipse/che/issues/18260, https://blog.travis-ci.com/2020-11-02-travis-ci-new-billing (Florent)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vRf8441WnoIHEvmXmO-BqvwW0WT4vKiLoAwfjwB3vmBxSGME2tOHyHNXpIN-JYjy5kKmikAb4afFDo_/pub)
+
+# 26-October-2020
+## Agenda
+1. Che plugin registry: keep only latest (and optional next) versions https://github.com/eclipse/che/issues/18183 (Florent( + Eric))
+2. Precreated namespaces demo https://www.youtube.com/watch?v=qyHfgkp9m7k&feature=youtu.be&ab_channel=MichalVala (Sergii Kabashniyk)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vTtuFwOISeIdkUi1Qd1-evVuYtexrSyEF0QrlhDpVuWR6FD2R0MJk8NPgFIrR5eELkgZOQx8puOIXYN/pub)
 
 # 19-October-2020
 ## Agenda
