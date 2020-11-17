@@ -15,6 +15,8 @@ The next Che dev meeting will take place on Monday, November 23th, 2020. You are
 2. Deprecation announcement for ssh key service, image pull secrets in user’s profile (Sergii Kabashniuk)
 3. Promote Dashboard Next https://github.com/eclipse/che/issues/18348 (Serhii Leshchenko)
 
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vTRRmxQjNTSUL-9ovn6itxGOIS5ldPrekK4poKmYupbHCv3_SeRGh_ogBjuNtADTytnUVpD738ZAhLI/pub)
+
 # 9-November-2020
 ## Agenda
 1. Remove regular team updates (Artem)
