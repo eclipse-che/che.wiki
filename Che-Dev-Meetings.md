@@ -1,13 +1,13 @@
 ## Purpose and Audience ##
-These conference calls are meant for the Che adopters and contributors to chat about some project development details (can be planning, concerns, or more technical details). The goal is to better synchronize and organize efforts of the various contributors in order to make Che better.
+These conference calls are meant for the Che adopters and contributors to chat about some project development details (can be planning, concerns, or more technical details). The goal is to better synchronize and organize the efforts of the various contributors in order to make Che better.
 
-It's open to anyone interested. You don't need to have a long history with Che to attend the talk, listen and ask relevant questions.
+It's open to anyone interested. You don't need to have a long history with Che to attend the talk, listen, and ask relevant questions.
 
 ## When and Where ##
 These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A00+AM+PST). You can be part of the meeting (mic + chat + video cam) with [BlueJeans](https://bluejeans.com/2488406763). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). Please reach [sunix](https://mattermost.eclipse.org/eclipse/messages/@sunix) in Mattermost to be added to the calendar event. [ical](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics)
 
-# Next meeting 21-December-2020
-The next Che dev meeting will take place on Monday, December 21st, 2020. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting 4-January-2021
+The next Che dev meeting will take place on Monday, January 4th, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
 
 # 7-December-2020
