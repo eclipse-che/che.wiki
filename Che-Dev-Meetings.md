@@ -6,8 +6,16 @@ It's open to anyone interested. You don't need to have a long history with Che t
 ## When and Where ##
 These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A00+AM+PST). You can be part of the meeting (mic + chat + video cam) with [BlueJeans](https://bluejeans.com/2488406763). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). Please reach [sunix](https://mattermost.eclipse.org/eclipse/messages/@sunix) in Mattermost to be added to the calendar event. [ical](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics)
 
-# Next meeting February 15, 2021
-The next Che dev meeting will take place on Monday, February 15, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting February 22, 2021
+The next Che dev meeting will take place on Monday, February 22, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+
+# 15-February-2021
+## Agenda
+1. Che and multiarch containers (Serhii L)
+2. Hosted Che EOL - March 1st. Register to the new SaaS - Developer Sandbox / workspaces.openshift.com (Ilya Buziuk)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vRq5SxNdiX7LzWMl7akF-PZpIs8dajlEWoI4UNDYdj5Gnt-S6kjNcheF95FFNGvvY7q9pcPC05DSHTU/pub)
+
 
 # 1-February-2021
 ## Agenda
