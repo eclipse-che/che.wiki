@@ -11,10 +11,10 @@ The next Che dev meeting will take place on Monday, March 1, 2021. You are welco
 
 # 22-February-2021
 ## Agenda
-1. che.openshift.io March 1st EOL reminder (Ilya Buziuk)
-2. master → main branch renaming in all che Repositories https://github.com/github/renaming (Florent)
-3. Container wrapper for Eclipse Dash License Tool https://github.com/che-incubator/dash-licenses (Serhii L)
-4. JIRA vs. GH issues - which is a better issue tracker, reporting tool, query tool, sprint planner, and why? (Nick, Eric, Radim)
+1. che.openshift.io [March 1st EOL](https://www.eclipse.org/lists/che-dev/msg04042.html) reminder (Ilya Buziuk)
+2. master ---> main branch [renaming](https://github.com/github/renaming) in all che Repositories (Florent)
+3. Container wrapper for Eclipse Dash License Tool [che-incubator/dash-licenses](https://github.com/che-incubator/dash-licenses) (Serhii L)
+4. [JIRA vs. GH issues](https://www.google.com/url?q=https://docs.google.com/document/d/1FJCqjzuQKLm-b00tmCJtvXHbOIzsqzZdlOZBz1VGayc/edit%23&sa=D&source=editors&ust=1614030641519000&usg=AOvVaw3pQtKS9jBFAZFXc7jjfez4) - which is a better issue tracker, reporting tool, query tool, sprint planner, and why? (Nick, Eric, Radim)
 5. Migration of repositories to a new organization. How? When? (Anatolii)
 
 Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vR-scelFW4nhqiaV-kycEJRpa6xQIi2QwBrI5crPv-FKLL8xfO4qzv3Joq7OiU5LFaJxW8N-8ncOOYK/pub)
