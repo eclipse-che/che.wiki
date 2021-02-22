@@ -9,6 +9,16 @@ These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.c
 # Next meeting February 22, 2021
 The next Che dev meeting will take place on Monday, February 22, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
+# 22-February-2021
+## Agenda
+1. che.openshift.io March 1st EOL reminder (Ilya Buziuk)
+2. master → main branch renaming in all che Repositories https://github.com/github/renaming (Florent)
+3. Container wrapper for Eclipse Dash License Tool https://github.com/che-incubator/dash-licenses (Serhii L)
+4. JIRA vs. GH issues - which is a better issue tracker, reporting tool, query tool, sprint planner, and why? (Nick, Eric, Radim)
+5. Migration of repositories to a new organization. How? When? (Anatolii)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vR-scelFW4nhqiaV-kycEJRpa6xQIi2QwBrI5crPv-FKLL8xfO4qzv3Joq7OiU5LFaJxW8N-8ncOOYK/pub)
+
 # 15-February-2021
 ## Agenda
 1. Che and multiarch containers (Serhii L)
