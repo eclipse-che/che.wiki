@@ -11,7 +11,7 @@ The next Che dev meeting will take place on Monday, March 15, 2021. You are welc
 
 # 1-March-2021
 ## Agenda
-1. Blog: Hosted Che / che.openshift.io EOL & Introduction to workspaces.openshift.com. [Google doc](https://docs.google.com/document/d/1yq9xmPb347jujRXWPPH3KOCozC08oGaAnihrxyNFPyk/edit) (Ilya Buziuk)
+1. Blog: Hosted Che / che.openshift.io EOL & Introduction to workspaces.openshift.com, [Google doc](https://docs.google.com/document/d/1yq9xmPb347jujRXWPPH3KOCozC08oGaAnihrxyNFPyk/edit). (Ilya Buziuk)
 2. codecov annotations in Pull Requests, [example](https://github.com/eclipse/che-theia/pull/778/files#diff-77f626d7c2a15f0a4681212c87225c4ad6647d9461f566eb7f99e7cc7702c872), [che-dev discussion](https://www.eclipse.org/lists/che-dev/msg04061.html)
  (Florent)
 
