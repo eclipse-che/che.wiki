@@ -6,8 +6,16 @@ It's open to anyone interested. You don't need to have a long history with Che t
 ## When and Where ##
 These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A00+AM+PST). You can be part of the meeting (mic + chat + video cam) with [BlueJeans](https://bluejeans.com/2488406763). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). Please reach [sunix](https://mattermost.eclipse.org/eclipse/messages/@sunix) in Mattermost to be added to the calendar event. [ical](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics)
 
-# Next meeting March 1, 2021
-The next Che dev meeting will take place on Monday, March 1, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting March 15, 2021
+The next Che dev meeting will take place on Monday, March 15, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+
+# 1-March-2021
+## Agenda
+1. Blog: Hosted Che / che.openshift.io EOL & Introduction to workspaces.openshift.com. [Google doc](https://docs.google.com/document/d/1yq9xmPb347jujRXWPPH3KOCozC08oGaAnihrxyNFPyk/edit) (Ilya Buziuk)
+2. codecov annotations in Pull Requests, [example](https://github.com/eclipse/che-theia/pull/778/files#diff-77f626d7c2a15f0a4681212c87225c4ad6647d9461f566eb7f99e7cc7702c872), [che-dev discussion](https://www.eclipse.org/lists/che-dev/msg04061.html)
+ (Florent)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vR76YhTr8V7wPoBBTHP8uyzZGwYpM3uFXYvW2GAr9LmkTsmVsZMkpgNrrkHke3cRtZOq2faLXic5eIY/pub)
 
 # 22-February-2021
 ## Agenda
