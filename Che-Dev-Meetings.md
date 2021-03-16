@@ -77,7 +77,7 @@ Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vTiScWCz4SRzxa
 See https://github.com/eclipse/che/issues/16258 and  https://issues.redhat.com/browse/CRW-1387 (Sun)
 3. What is the state with Dashboard Next replacement? (Serhii L)
 
-Minutes: [Google doc](https://docs.google.com/document/u/1/d/e/2PACX-1vQqUlqi8jLbfw-5cCGS3nm7OgTGxPO-2l9es7P90s5RQdzyK5pATHEBnx54-XdSul466BpVEZYJWq1Y/pub)
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vS3SjBxwmLUp4_RXaEWIMZJngFVRqNIdD_GHyEPy1ix9jEc8v6-jv6wTncwGdHc6nogQCNPxSnkRmgx/pub)
 
 # 7-December-2020
 ## Agenda
