@@ -6,8 +6,17 @@ It's open to anyone interested. You don't need to have a long history with Che t
 ## When and Where ##
 These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A00+AM+PST). You can be part of the meeting (mic + chat + video cam) with [BlueJeans](https://bluejeans.com/2488406763). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). Please reach [sunix](https://mattermost.eclipse.org/eclipse/messages/@sunix) in Mattermost to be added to the calendar event. [ical](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics)
 
-# Next meeting March 15, 2021
-The next Che dev meeting will take place on Monday, March 15, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting March 22, 2021
+The next Che dev meeting will take place on Monday, March 22, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+
+# 15-March-2021
+## Agenda
+1. Migration `che-operator` and `che-machine-exec` repositories to the `eclipse-che` organization [#18995](https://github.com/eclipse/che/issues/18995). (Flavius/Anatolii)
+2. What time zone we should use for the Che community meeting (Roman)
+3. Leftover nightly/RC/test jobs on CI Centos [#19287](https://github.com/eclipse/che/issues/19287) (Nick)
+4. Nightly vs next tag [#19291](https://github.com/eclipse/che/issues/19291) (Serhii L)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vS5Qt6gIdwfyV7K_4uIFXxtPvf41A5Eg7wR2vUo4vEqhLwKTzhjBIQIy3AqGM1SGvuH_hygrQhP0Is5/pub)
 
 # 1-March-2021
 ## Agenda
