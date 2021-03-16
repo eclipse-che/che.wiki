@@ -41,7 +41,7 @@ Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vSdNrnIhqaTNpo
 1. Che and multiarch containers (Serhii L)
 2. Hosted Che EOL - March 1st. Register to the new SaaS - Developer Sandbox / workspaces.openshift.com (Ilya Buziuk)
 
-Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vRq5SxNdiX7LzWMl7akF-PZpIs8dajlEWoI4UNDYdj5Gnt-S6kjNcheF95FFNGvvY7q9pcPC05DSHTU/pub)
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vRUGKK5CesA-5D7N8OIcY1Alf3q9Vs3d6J_xcZ2VbfCnYY0JGjJkcenGt9Bb8PIA07W4biRn6Ra7I-8/pub)
 
 
 # 1-February-2021
