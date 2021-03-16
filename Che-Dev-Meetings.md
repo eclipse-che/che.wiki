@@ -16,7 +16,7 @@ The next Che dev meeting will take place on Monday, March 22, 2021. You are welc
 3. Leftover nightly/RC/test jobs on CI Centos [#19287](https://github.com/eclipse/che/issues/19287) (Nick)
 4. Nightly vs next tag [#19291](https://github.com/eclipse/che/issues/19291) (Serhii L)
 
-Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vS5Qt6gIdwfyV7K_4uIFXxtPvf41A5Eg7wR2vUo4vEqhLwKTzhjBIQIy3AqGM1SGvuH_hygrQhP0Is5/pub)
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vS1Ag1Yweym7EltQsBZx9tIwJQbnOPYV4gMQu-qtyR6Yq4MT-eJ-JGrYuS0Po85X7hErQLYM4NqYxsO/pub)
 
 # 1-March-2021
 ## Agenda
