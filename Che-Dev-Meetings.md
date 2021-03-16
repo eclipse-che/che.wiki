@@ -24,7 +24,7 @@ Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vS1Ag1Yweym7El
 2. codecov annotations in Pull Requests, [example](https://github.com/eclipse/che-theia/pull/778/files#diff-77f626d7c2a15f0a4681212c87225c4ad6647d9461f566eb7f99e7cc7702c872), [che-dev discussion](https://www.eclipse.org/lists/che-dev/msg04061.html)
  (Florent)
 
-Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vR76YhTr8V7wPoBBTHP8uyzZGwYpM3uFXYvW2GAr9LmkTsmVsZMkpgNrrkHke3cRtZOq2faLXic5eIY/pub)
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vS7kaC8AOPeoBid4w8oTymd26ou4Mhdi-f40Q-uIwzwBTny1sUwoS3E8TKMRVN4WrgqglWoOFU9Y3su/pub)
 
 # 22-February-2021
 ## Agenda
