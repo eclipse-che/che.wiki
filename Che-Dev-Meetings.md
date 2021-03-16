@@ -34,7 +34,7 @@ Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vS7kaC8AOPeoBi
 4. [JIRA vs. GH issues](https://www.google.com/url?q=https://docs.google.com/document/d/1FJCqjzuQKLm-b00tmCJtvXHbOIzsqzZdlOZBz1VGayc/edit%23&sa=D&source=editors&ust=1614030641519000&usg=AOvVaw3pQtKS9jBFAZFXc7jjfez4) - which is a better issue tracker, reporting tool, query tool, sprint planner, and why? (Nick, Eric, Radim)
 5. Migration of repositories to a new organization. How? When? (Anatolii)
 
-Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vR-scelFW4nhqiaV-kycEJRpa6xQIi2QwBrI5crPv-FKLL8xfO4qzv3Joq7OiU5LFaJxW8N-8ncOOYK/pub)
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vSdNrnIhqaTNpotc20Na19jKDWop836SXfjPH7ez4LSORdnucG2DLZo_xcLLNjUhSyn2lgV1KGQ-jH_/pub)
 
 # 15-February-2021
 ## Agenda
