@@ -54,7 +54,7 @@ Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vRUGKK5CesA-5D
 6. OpenVSX removed some VS Code extensions due to lack of publisher agreement https://github.com/eclipse/che/issues/18933 (Florent)
 7. Happy path broken few times last week (Florent)
 
-Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vQdfJsApFv9G4mQykSu50y4xzKWmV9ZW_bb4Sw3zKj48fA7aaIt_MwrzAi_CUYP38rl5EhwG-53aReU/pub)
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vT5UpSImuVawzM0W0HFIeNFGOudL7dRtAx3cFltL3NBXMRPCSv_GAqf-hpshmz_On7exgv70SKZAvih/pub)
 
 
 # 25-January-2021
