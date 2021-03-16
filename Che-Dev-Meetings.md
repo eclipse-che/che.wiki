@@ -61,7 +61,7 @@ Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vT5UpSImuVawzM
 ## Agenda
 1. Separate chectl version and Eclipse Che version to deploy https://github.com/eclipse/che/issues/18022 (Mykola)
 
-Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vT2HSYMTmgJE2k7W11dpvAs6j-H9hQRIdlhKGEa6Wfi_4n-KEwY7xnO35Psw5Csyhk5dTKzYEPJts3h/pub)
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vQzLb9rklgZYiA_YGA6WBniLJ989wxD2uyR80z67PTqmZR0NRKqBl9tMwSci_ybv1hrJPgDRqmM5yuQ/pub)
 
 # 18-January-2021
 ## Agenda
