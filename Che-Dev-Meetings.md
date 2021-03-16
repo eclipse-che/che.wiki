@@ -68,7 +68,7 @@ Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vQzLb9rklgZYiA
 1. Linkless build https://github.com/eclipse/che/issues/16852 (Thomas)
 2. 7.24.2 release status https://github.com/eclipse/che/issues/18792 (Ilya)
 
-Minutes: [Google doc](https://docs.google.com/document/u/1/d/e/2PACX-1vT097Gqnq8rCN8t9KBS2Fxa5G-ZfOgpoT3-vugbsf3skQnk7EHrQS7uZcZGRjY-C_3IaIaOcX-LZvwV/pub)
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vTiScWCz4SRzxa6gVtc5bvMfohokKWHDly1OpC3ZquhOZnRsmYb3kuVK1zdQyn-AzEQCpv4_HIHjwOb/pub)
 
 # 11-January-2021
 ## Agenda
