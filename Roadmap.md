@@ -3,7 +3,7 @@ Eclipse Che follows a release cycles with a sprint planned every 3 weeks, with a
 
 The epics and features that roll into a milestone are determined by pull request readiness of the feature at the time a milestone begins. In other words, we only place into a milestone features that are code complete and waiting for master-integration and testing.
 
-Full details of all of the work in a specific release is included in the [Changelog](https://github.com/eclipse/che/blob/master/CHANGELOG.md) file, which is updated after every release.
+Full details of all of the work in a specific release is included in the [release changelog](https://github.com/eclipse/che/releases/latest).
 
 # Current sprint planning
 
@@ -68,23 +68,4 @@ In order to be a true hybrid cloud IDE, we need to be able to build images insid
 
 # Past Releases
 
-| Sprint start | Sprint end | Sprint number | Release |
-|---------------|---------------|-------|-------------------|
-| 9-Aug-2017	| 29-Aug-2017	| 136	| [5.17.0](https://github.com/eclipse/che/releases/tag/5.17.0) |
-| 30-Aug-2017	| 19-Sep-2017	| 137	| [5.18.0](https://github.com/eclipse/che/releases/tag/5.18.0) ([release notes](https://che.eclipse.org/release-note-5-18-993516476315))|
-| 20-Sep-2017	| 10-Oct-2017	| 138	| [5.19.0](https://github.com/eclipse/che/releases/tag/5.19.0) |
-| 11-Oct-2017	| 31-Oct-2017	| 139	| [5.20.0](https://github.com/eclipse/che/releases/tag/5.20.0), [6.0.0-M1](https://github.com/eclipse/che/releases/tag/6.0.0-M1) |
-| 1-Nov-2017	| 21-Nov-2017	| 140	| [5.21.0](https://github.com/eclipse/che/releases/tag/5.21.0), [6.0.0-M2](https://github.com/eclipse/che/releases/tag/6.0.0-M2)  |
-| 22-Nov-2017	| 12-Dec-2017	| 141	| [5.22.0](https://github.com/eclipse/che/releases/tag/5.22.0), [6.0.0-M3](https://github.com/eclipse/che/releases/tag/6.0.0-M3)  |
-| 13-Dec-2017	| 2-Jan-2018	| 142	| [6.0.0-M4](https://github.com/eclipse/che/releases/tag/6.0.0-M4)  |
-| 3-Jan-2018	| 23-Jan-2018	| 143	| [6.0.0](https://github.com/eclipse/che/releases/tag/6.0.0) ([release notes](https://che.eclipse.org/release-notes-eclipse-che-6-0-43feff5797e5)) |
-| 24-Jan-2018	| 13-Feb-2018	| 144	| [6.1.0](https://github.com/eclipse/che/releases/tag/6.1.0) |
-| 14-Feb-2018	| 6-Mar-2018	| 145	| [6.2.0](https://github.com/eclipse/che/releases/tag/6.2.0) |
-| 7-Mar-2018	| 27-Mar-2018	| 146	| [6.3.0](https://github.com/eclipse/che/releases/tag/6.3.0) |
-| 28-Mar-2018	| 17-Apr-2018	| 147	| [6.4.0](https://github.com/eclipse/che/releases/tag/6.4.0) |
-| 18-Apr-2018	| 8-May-2018	| 148	| [6.5.0](https://github.com/eclipse/che/releases/tag/6.5.0) |
-| 9-May-2018	| 29-May-2018	| 149   | [6.6.0](https://github.com/eclipse/che/releases/tag/6.6.0) |
-| 30-May-2018	| 19-Jun-2018	| 150 | [6.7.0](https://github.com/eclipse/che/releases/tag/6.7.0) |  |
-| 20-Jun-2018	| 10-Jul-2018	| 151	| [6.8.0](https://github.com/eclipse/che/releases/tag/6.8.0) |
-| 11-Jul-2018	| 31-Jul-2018	| **152** |  [Sprint planning](https://github.com/eclipse/che/issues?utf8=%E2%9C%93&q=label%3Akind%2Fplanning+Sprint%3A+152)  |
-| 1-Aug-2018	| 20-Aug-2018	| 153 |  |
+A new Che stable version is released every 3 weeks. The full list as well as the details of every single releases is available [on the GitHub release page](https://github.com/eclipse/che/releases/latest).
