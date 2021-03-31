@@ -9,6 +9,18 @@ These meetings take place every [Monday, 7:00 AM PST](https://www.wolframalpha.c
 # Next meeting April 05, 2021
 The next Che dev meeting will take place on Monday, April 05, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
+# 29-March-2021
+## Agenda
+1. Hosted Che [Blog Post](https://blogs.eclipse.org/post/brian-king/introducing-new-che-workspaces-openshift) (Brian King)
+2. Multi-root workspaces are now enabled by default (Florent B)
+3. The new dashboard click party - contact Serhii to participate (Serhii L)
+4. [Migration](https://github.com/eclipse/che/issues/19329) to eclipse-che org 
+5. AWS, Cloud 9, docker compose (Ida Olsen)
+6. Docs [survey](https://forms.gle/PhVrKEMrgvJwo3bs7) (Fabrice FT)
+7. [Removal](https://github.com/eclipse/che/issues/18941) of che-server and che-parent maven artifacts  (Nick B)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vTu6nYs9SAgAc0UITdxjRWSE49Htfi7wejsYjrsQCA5un938q3MnvpsO1MNYCZ2ZeAShcwQti_QURBP/pub)
+
 # 15-March-2021
 ## Agenda
 1. Migration `che-operator` and `che-machine-exec` repositories to the `eclipse-che` organization [#18995](https://github.com/eclipse/che/issues/18995). (Flavius/Anatolii)
