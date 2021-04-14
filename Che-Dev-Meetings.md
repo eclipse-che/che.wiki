@@ -19,11 +19,11 @@ The next Che dev meeting will take place on Monday, April 19, 2021. You are welc
 1. Multiple vulnerabilities in images (Jenia Dysln)
 2. Installation in restricted env using chectl (Jenia Dysln)
 3. Alternative formats to consider for the Devfile (Andreas (Ida))
-4. Base runtime image Context [PR](https://github.com/eclipse/che/pull/19195) (Sergii Kabashniuk) 
+4. Base runtime image Context, [PR](https://github.com/eclipse/che/pull/19195) (Sergii Kabashniuk) 
 5. Deprecate namespace strategies other than "per user" (Sergii Kabashniuk)
 6. Switching CRD to V1 (Anatolii)
-7. Switching from `master` to `main` branch for `che-operator` , `che-machine-exec` and `chectl` repositories [issue](https://github.com/eclipse/che/issues/19410) (Flavius)
-8. Dashboard as separate deployment [PR](https://github.com/eclipse-che/che-operator/pull/684) (Serhii Leshchenko)
+7. Switching from `master` to `main` branch for `che-operator` , `che-machine-exec` and `chectl` repositories, [issue](https://github.com/eclipse/che/issues/19410) (Flavius)
+8. Dashboard as separate deployment, [PR](https://github.com/eclipse-che/che-operator/pull/684) (Serhii Leshchenko)
 
 Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vTpXHrIkazOjK5Y3jqYNSrUOF-2uML_Xl-EhDgUln687o_7EqnS5Am22GHO996djJIWA8194qA_qUif/pub)
 
