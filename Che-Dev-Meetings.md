@@ -14,6 +14,14 @@ A topic received after that time will be moved to the next meeting.
 # Next meeting April 26, 2021
 The next Che dev meeting will take place on Monday, April 26, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
+# 19-April-2021
+## Agenda
+1. Request from https://bugs.eclipse.org/bugs/show_bug.cgi?id=572898 (Serhii Leshchenko)
+2. Multi-root will be the only mode in Che-Theia, no feature toggle anymore: [issue for tracking](https://github.com/eclipse/che/issues/19594) (Artem)
+3. Migrate dashboard to yarn 2: [issue for tracking](https://github.com/eclipse/che/issues/19613) (Oleksii Orel)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vRHTwSmKVM4p6B9QRTM_03Ugl8wON_mNZTkpLpDltXALahTHhLR8FoVxjKAh4WWXIesX9DklPdVFm0U/pub)
+
 # 12-April-2021
 ## Agenda
 1. Multiple vulnerabilities in images (Jenia Dysln)
