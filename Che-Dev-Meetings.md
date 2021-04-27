@@ -11,8 +11,18 @@ We really appreciate the time of all participants, so we cancel the meeting when
 We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
 A topic received after that time will be moved to the next meeting.
 
-# Next meeting April 26, 2021
-The next Che dev meeting will take place on Monday, April 26, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting May 03, 2021
+The next Che dev meeting will take place on Monday, May 03, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+
+# 26-April-2021
+## Agenda
+1. Multiarch Che (Z and Power images to be built w/ Travis) (Nick, Eric)
+2. How to proceed with dependencies which score is below 75 ? (Anatolii)
+3. Che server parameters reference documentation, [issue](https://github.com/eclipse/che/issues/19630), WIP Implementation: [PR#1](https://github.com/eclipse/che/pull/19637), [PR#2](https://github.com/eclipse/che-docs/pull/1962) (Fabrice)
+4. Team updates within `Teams updates` section of [the document](https://docs.google.com/document/d/1e9CpWiElriOOwIjXwyOVz-z5W8LW1wki42QnQnH4diU/edit#bookmark=id.m9xlf213rywm) (Florent)
+5. [Che docs use survey](https://docs.google.com/forms/d/e/1FAIpQLSfOH0vKLqCJL3CnKVfJYVoHj5Vsc5v-lqZ_sYCzC9dexACp3Q/viewform) (Fabrice)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vRkZk3nX3VIFq1-8D18yGuj_Xvt8jDc6D63jFGq_onnWPSQ1MPO06iL8bYZDusO7Iwg5YOgy9qqncBU/pub)
 
 # 19-April-2021
 ## Agenda
