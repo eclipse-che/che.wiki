@@ -30,13 +30,14 @@ They will appear in the https://github.com/eclipse/che/contribute page.
 Issues related to a specific functional area of Che. https://github.com/eclipse/che/labels?q=area
 
 
-### [Bug Severities](https://github.com/eclipse/che/labels?q=severity) 
+### [Bug Severities and Priorities](https://github.com/eclipse/che/labels?q=severity) 
 | Label        | Description
 | ------------ |-------------
 | `severity/blocker`| Causes system to crash and be non-recoverable or prevents Che developers from working on Che code.  Must be resolved immediately. Can only be applied to `kind/bugs`.
 | `severity/P1`| Has a major impact to usage or development of the system. Issues / PRs with P1 status should be prioritized during sprint planning. Can be applied to all kinds of issues. Not all issues need a severity. If an enhancement or bug will take >1 sprint to address consider using the `roadmap/*` labels instead.
 | `severity/P2`| Has a minor but important impact to the usage or development of the system. Should be considered when planning sprints. Can be applied to all kinds of issues. Not all issues need a severity. If an enhancement or bug will take >1 sprint to address consider using the `roadmap/*` labels instead.
 | `severity/P3`| An issue with less priority than a P2. Optional work that might get done, or might not. See also [help wanted](https://github.com/eclipse/che/labels/help%20wanted) issues
+| `help wanted`| As with P3 issues, this is work that no one is currently tracking. Feel free to take this one. We'll help you!
 
 ### [Issue Level](https://github.com/eclipse/che/labels?q=level)
 | Label        | Description
