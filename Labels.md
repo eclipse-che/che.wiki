@@ -1,6 +1,8 @@
 ## Issue Labels
 The Eclipse Che project relies heavily on [issue labels](https://github.com/eclipse/che/labels) as a way to communicate status and responsibility.
 
+Note that this page only documents SOME of the labels used in the Eclipse Che project. For the others, use your best judgement to determine what they're for or how they're used. 
+
 ### New contributors
 The following labels are for issues and pull request that new contributors can start with.
 They will appear in the https://github.com/eclipse/che/contribute page.
