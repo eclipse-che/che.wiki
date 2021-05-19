@@ -14,6 +14,15 @@ A topic received after that time will be moved to the next meeting.
 # Next meeting May 24, 2021
 The next Che dev meeting will take place on Monday, May 24, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
+# 17-May-2021
+## Agenda
+1. Move che-server source code to https://github.com/eclipse-che/che-server.   
+Migrate maven projects involved in building Che server to new eclipse-che org ([issue](https://github.com/eclipse/che/issues/19754)) (Sergii Kabashniuk)
+2. Move https://github.com/eclipse/che to  https://github.com/eclipse-che/che (Sergii Kabashniuk)
+3. Upcoming events reminders: [Cloud IDE Day](https://ecdtools.eclipse.org/events/idesummit/2021/), EclipseCon - [Call for Proposals](https://www.eclipsecon.org/2021/cfp) (Brian King)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vSVpYqu2tWH_p7_NMJraadEZHIo9PVVptH-Pspf1h-A_S0kqsa4ukcMktWXZtyanpn6CyR3FA5UVo15/pub)
+
 # 26-April-2021
 ## Agenda
 1. Multiarch Che (Z and Power images to be built w/ Travis) (Nick, Eric)
