@@ -14,6 +14,13 @@ A topic received after that time will be moved to the next meeting.
 # Next meeting May 31, 2021
 The next Che dev meeting will take place on Monday, May 31, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
+# 24-May-2021
+## Agenda
+1. Any possibility of getting some love for che on Azure using Traefik? ([comments in mattermost Eclipse Che channel](https://mattermost.eclipse.org/eclipse/pl/h3ijwwxbcffpmp7kfeqob5s7ra)) (Joe Fullmer)
+2. Problem with cloning get started samples on the workspaces.openshift.com - [issue](https://github.com/eclipse/che/issues/19853) (Ilya Buziuk)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vSf1-gzF1A22U8AGIoclt6hjMCO9IGooswYFUb0Fl0VuNhDjf5uPmlYsEKJzHvPq9_JUXwMdaPrrYOX/pub)
+
 # 17-May-2021
 ## Agenda
 1. Move che-server source code to https://github.com/eclipse-che/che-server.   
