@@ -14,6 +14,15 @@ A topic received after that time will be moved to the next meeting.
 # Next meeting June 07, 2021
 The next Che dev meeting will take place on Monday, June 07, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
+# 31-May-2021
+## Agenda
+1. Theia frontend plugins: do we need them or not? (Vitaliy Guliy) 
+2. Please review backup / restore PR. It introduces new controllers for Che operator as well as new CRDs - [PR](https://github.com/eclipse-che/che-operator/pull/844) (Mykola Morhun)
+3. Android applications development and debug on physical device using Android Studio in Eclipse Che - [Demo](https://drive.google.com/file/d/1QHY73ACoq0hCSH9Df53jc9mEaN61y0lr/view) (Vlad Zhukovskyi)
+4. Moving away from nightly image builds. Now using :next (build for every commit) tags, as well as duplicated SHA tags for all development/release builds - [issue](https://github.com/eclipse/che/issues/19291) (Mykhailo Kuznietsov)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vSs-cRIrYYcqo7q1XcaWEc02tYQlkL6wx7HaxIJztXtBW7E6NyMEjy1duVZr_CE4wGCy2WVnfxObWEf/pub)
+
 # 24-May-2021
 ## Agenda
 1. Any possibility of getting some love for che on Azure using Traefik? (Joe Fullmer)<br/>(please see details in [mattermost Eclipse Che channel](https://mattermost.eclipse.org/eclipse/pl/h3ijwwxbcffpmp7kfeqob5s7ra)) 
