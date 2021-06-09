@@ -18,7 +18,7 @@ The next Che dev meeting will take place on Monday, June 14, 2021. You are welco
 ## Agenda
 1. Post-7.yy.0 release milestone cleanup (Nick) 
 2. Che docs version in master (Sergii Kabashniuk)
-3. Test product info in comments with Happy path PR test results [example](https://github.com/eclipse-che/che-theia/pull/1108#issuecomment-855886615) (Dmytro Nochevnov)
+3. Test product info in comments with Happy path PR test results, [example](https://github.com/eclipse-che/che-theia/pull/1108#issuecomment-855886615) (Dmytro Nochevnov)
 4. Weekly review of merged PRs and Release Notes, [details](https://docs.jboss.org/pages/viewpage.action?spaceKey=RHDEVDOCS&title=CRW+Releases+Notes+and+Known+Issues+Process) (Mario)
 
 
