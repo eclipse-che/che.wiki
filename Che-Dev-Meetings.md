@@ -14,6 +14,16 @@ A topic received after that time will be moved to the next meeting.
 # Next meeting June 14, 2021
 The next Che dev meeting will take place on Monday, June 14, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
+# 07-June-2021
+## Agenda
+1. Post-7.yy.0 release milestone cleanup (Nick) 
+2. Che docs version in master (Sergii Kabashniuk)
+3. Test product info in comments with Happy path PR test results [example](https://github.com/eclipse-che/che-theia/pull/1108#issuecomment-855886615) (Dmytro Nochevnov)
+4. Weekly review of merged PRs and Release Notes, [details](https://docs.jboss.org/pages/viewpage.action?spaceKey=RHDEVDOCS&title=CRW+Releases+Notes+and+Known+Issues+Process) (Mario)
+
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vQu_WQOJreGyZsttLc5zkqwKZgLd3F5oJv034H0U3dUVRKapB7ULLqNNi0Rs8g76FICFE6TcHIBGzHQ/pub)
+
 # 31-May-2021
 ## Agenda
 1. Theia frontend plugins: do we need them or not? (Vitaliy Guliy) 
