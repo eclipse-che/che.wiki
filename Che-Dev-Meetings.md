@@ -14,6 +14,16 @@ A topic received after that time will be moved to the next meeting.
 # Next meeting June 21, 2021
 The next Che dev meeting will take place on Monday, June 21, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
+# 14-June-2021
+## Agenda
+1. Go-builder/Go/generic-runtime image for Che tooling. Ubi8-minimal as basic runtime.<br/>Same approach to build these images. Multi-architecture support. (Sergii Kabashniuk) 
+2. Using Travis-CI for all arch (Cindy Lee/Kirk Crane/Amit Ghatwal)
+3. QE reviews on procedures (Fabrice Flore-Thebault)
+4. Update on migration to eclipse-che org and master -> main as default branch (Nick B)
+5. Conventional commits - [details](https://www.conventionalcommits.org/en/v1.0.0/) (Mario)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vSNj8UQjZKUeAsLRjKQaVf6FK7VFUFr6BPIr4QFZCk3KDaye8d94bQlc1ANkhtqOaDZK-bEqCM7ChIa/pub)
+
 # 07-June-2021
 ## Agenda
 1. Post-7.yy.0 release milestone cleanup (Nick) 
