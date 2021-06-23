@@ -14,6 +14,12 @@ A topic received after that time will be moved to the next meeting.
 # Next meeting June 28, 2021
 The next Che dev meeting will take place on Monday, June 28, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
+# 21-June-2021
+## Agenda
+1. Devfile 2.0 registry ([link](https://www.google.com/url?q=https://drive.google.com/file/d/1BcrzEe1HOqek8480N_zavJ8URH0wa0tK/view?usp%3Dsharing&sa=D&source=editors&ust=1624459167599000&usg=AOvVaw0mSpshTM9fQOlnv9o6jg5L)). (Elson Yuen)
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vQ2BW3shYdO_UH3T6FtB6LwmkHN8Me-x9j8ACdeHZSY0MZIHnU-Q_w3t_KI5LvGXhDpxYTx_hRopVph/pub)
+
 # 14-June-2021
 ## Agenda
 1. Go-builder/Go/generic-runtime image for Che tooling. Ubi8-minimal as basic runtime.<br/>Same approach to build these images. Multi-architecture support. (Sergii Kabashniuk) 
