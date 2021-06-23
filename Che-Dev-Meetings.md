@@ -16,7 +16,7 @@ The next Che dev meeting will take place on Monday, June 28, 2021. You are welco
 
 # 21-June-2021
 ## Agenda
-1. Devfile 2.0 registry ([link](https://www.google.com/url?q=https://drive.google.com/file/d/1BcrzEe1HOqek8480N_zavJ8URH0wa0tK/view?usp%3Dsharing&sa=D&source=editors&ust=1624459167599000&usg=AOvVaw0mSpshTM9fQOlnv9o6jg5L)). (Elson Yuen)
+1. Devfile 2.0 registry. (Elson Yuen)
 
 Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vQ2BW3shYdO_UH3T6FtB6LwmkHN8Me-x9j8ACdeHZSY0MZIHnU-Q_w3t_KI5LvGXhDpxYTx_hRopVph/pub)
 
