@@ -14,6 +14,16 @@ A topic received after that time will be moved to the next meeting.
 # Next meeting July 05, 2021
 The next Che dev meeting will take place on Monday, July 05, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
+# 28-June-2021
+## Agenda
+1. Docs PR template [#2043](https://github.com/eclipse/che-docs/pull/2043/files) - Creating visibility in upstream for the checklist writers are using. Useful? Confusing? (Fabrice)
+2. [New Youtube channel](https://www.youtube.com/channel/UCA3F7LmObmw10tgHZOoUV2g), [ML](https://www.eclipse.org/lists/che-dev/msg04198.html). (Sun)
+3. Releases. (All)
+
+Recording: https://youtu.be/V-JLYP-DdNo
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vR_tmJW74keg-9f_dluSJo4fJr8PtqQ2UiUPgBobf79WjIeEjI3IKNhBZzBNY-gGz_vX2Q4JB-RX6A-/pub)
+
 # 21-June-2021
 ## Agenda
 1. Devfile 2.0 registry. (Elson Yuen)
