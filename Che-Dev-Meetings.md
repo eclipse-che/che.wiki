@@ -19,7 +19,7 @@ The next Che dev meeting will take place on Monday, July 12, 2021. You are welco
 1. Github issues template with forms - [issue](https://github.com/eclipse/che/issues/20054) (Florent Benoit)
 2. Store more metadata in github che repository - [issue](https://github.com/eclipse/che/issues/20082) (Florent Benoit)
 
-Recording: https://youtu.be/V-JLYP-DdNo
+Recording: https://youtu.be/xPvs9lBtYrs
 
 Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vQo2F1dopwaQisfnqH24w-ErkGY6jI_SjRP4OZ7k2S23bku14o0KQdwyFnf2v80D3gi0fTx6Gp5ECbT/pub)
 
