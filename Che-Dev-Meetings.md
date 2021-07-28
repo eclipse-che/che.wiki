@@ -14,6 +14,15 @@ A topic received after that time will be moved to the next meeting.
 # Next meeting August 02, 2021
 The next Che dev meeting will take place on Monday, August 02, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
+# 26-July-2021
+## Agenda
+1. Migrate manifests and API clients to use the networking.k8s.io/v1 API version - [#20019](https://github.com/eclipse/che/issues/20019) (Anatolii)
+2. Update areas labels corresponding to DevWorkspace engine, e.g DevWorkspace Che Operator (che-dwr ?) (Serhii L)
+
+Recording: https://youtu.be/8z69vlLeEIU
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vTJw5vzHsNxAkY-Djk7hO-iro2iDnX4Wm-Oq-tILriAiTtht3isvhL8eWbyxsyWFOh6NXUGP3UQK1mT/pub)
+
 # 05-July-2021
 ## Agenda
 1. Github issues template with forms - [issue](https://github.com/eclipse/che/issues/20054) (Florent Benoit)
