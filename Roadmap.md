@@ -1,5 +1,7 @@
 # Eclipse Che Roadmap
-Eclipse Che follows a release cycles with a sprint planned every 3 weeks, with a new release after every sprint. For serious issues, we occasionally make a bug fix release during a sprint. While working on a current sprint, we plan the following sprint. We thematically break the major functionality into epics that have sub-issues that can span many sprints, and sometimes across many releases. We do our best to incorporate all of a feature into a single release, but it often requires that we break functionality across multiple release milestones.
+Eclipse Che follows a 3-week sprint cycle, with a new release after every sprint. In the unfortunate case where serious issues are found after a release, a bug fix release will follow during the next sprint. During the last week of the current sprint, we review and prioritize the backlog to plan the following sprint.
+
+We break the major functionality into epics that have sub-issues which may span many sprints / releases. We do our best to incorporate fully complete features in a single release, but feature complexity often requires that we break functionality across multiple releases (milestones).
 
 The epics and features that roll into a milestone are determined by pull request readiness of the feature at the time a milestone begins. In other words, we only place into a milestone features that are code complete and waiting for master-integration and testing.
 
@@ -9,12 +11,19 @@ Full details of all of the work in a specific release is included in the [releas
 
 At any time you can see what is being worked on:
 - See [high level planning per sprint per team](https://github.com/eclipse/che/labels/kind%2Fplanning)
-- See [issues in the current sprint](https://github.com/eclipse/che/labels/sprint%2Fcurrent-sprint).
-- See [issues planned for the following sprint](https://github.com/eclipse/che/labels/sprint%2Fnext-sprint).
+- See [issues in the current sprint](https://github.com/eclipse/che/labels/sprint%2Fcurrent).
+- See [issues planned for the following sprint](https://github.com/eclipse/che/labels/sprint%2Fnext).
 - See [PRs in code-review](https://github.com/eclipse/che/pulls?q=is%3Apr+is%3Aopen+label%3Astatus%2Fcode-review).
 
-# Our plans for the next 6-12 months
+# Our plans for the next 3-12 months
 
+## [Roadmap 3 months](https://github.com/eclipse/che/labels/roadmap%2F3-months)
+
+## [Roadmap 6 months](https://github.com/eclipse/che/labels/roadmap%2F6-months)
+
+## [Roadmap 12 months](https://github.com/eclipse/che/labels/roadmap%2F1-year)
+
+#Themes
 ## Ease of use
 ### P1
 * Error reporting, Diagnostic Mechanism and Troubleshooting \
