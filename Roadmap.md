@@ -17,13 +17,13 @@ At any time you can see what is being worked on:
 
 # Our plans for the next 3-12 months
 
-## [Roadmap 3 months](https://github.com/eclipse/che/labels/roadmap%2F3-months)
+### [Roadmap 3 months](https://github.com/eclipse/che/labels/roadmap%2F3-months)
 
-## [Roadmap 6 months](https://github.com/eclipse/che/labels/roadmap%2F6-months)
+### [Roadmap 6 months](https://github.com/eclipse/che/labels/roadmap%2F6-months)
 
-## [Roadmap 12 months](https://github.com/eclipse/che/labels/roadmap%2F1-year)
+### [Roadmap 12 months](https://github.com/eclipse/che/labels/roadmap%2F1-year)
 
-#Themes
+# Themes
 ## Ease of use
 ### P1
 * Error reporting, Diagnostic Mechanism and Troubleshooting \
