@@ -1,11 +1,11 @@
 ## Issue Labels
 The Eclipse Che project relies heavily on [issue labels](https://github.com/eclipse/che/labels) as a way to communicate status and responsibility.
 
-Note that this page only documents SOME of the labels used in the Eclipse Che project. For the others, use your best judgement to determine what they're for or how they're used. 
+**Note:** this page only documents SOME of the most used labels in the Eclipse Che project. 
 
 ### New contributors
-The following labels are for issues and pull request that new contributors can start with.
-They will appear in the https://github.com/eclipse/che/contribute page.
+The following labels are for issues and pull requests that new contributors can start with.
+The corresponding issues appear in the [Contribute](https://github.com/eclipse/che/contribute) page.
 
 | Label        | Description
 | ------------ |-------------
@@ -27,16 +27,16 @@ They will appear in the https://github.com/eclipse/che/contribute page.
 | `kind/usability`| Issues related to the end-user experience.
 
 ### [Areas](https://github.com/eclipse/che/labels?q=area)
-Issues related to a specific functional area of Che. https://github.com/eclipse/che/labels?q=area
+Issues related to a specific functional area of Che (e.g. che-server, dashboard, install, editors).
 
 
 ### [Bug Severities and Priorities](https://github.com/eclipse/che/labels?q=severity) 
 | Label        | Description
 | ------------ |-------------
-| `severity/blocker`| Causes system to crash and be non-recoverable or prevents Che developers from working on Che code.  Must be resolved immediately. Can only be applied to `kind/bugs`.
+| `severity/blocker`| Causes a system to crash and be non-recoverable or prevents Che developers from working on Che code.  Must be resolved immediately. Can only be applied to `kind/bugs`.
 | `severity/P1`| Has a major impact to usage or development of the system. Issues / PRs with P1 status should be prioritized during sprint planning. Can be applied to all kinds of issues. Not all issues need a severity. If an enhancement or bug will take >1 sprint to address consider using the `roadmap/*` labels instead.
 | `severity/P2`| Has a minor but important impact to the usage or development of the system. Should be considered when planning sprints. Can be applied to all kinds of issues. Not all issues need a severity. If an enhancement or bug will take >1 sprint to address consider using the `roadmap/*` labels instead.
-| `severity/P3`| An issue with less priority than a P2. Optional work that might get done, or might not. See also [help wanted](https://github.com/eclipse/che/labels/help%20wanted) issues
+| `severity/P3`| Lowest priority issue. Optional work. See also [help wanted](https://github.com/eclipse/che/labels/help%20wanted) issues
 | `help wanted`| As with P3 issues, this is work that no one is currently tracking. Feel free to take this one. We'll help you!
 
 ### [Issue Level](https://github.com/eclipse/che/labels?q=level)
@@ -51,7 +51,7 @@ Issues related to a specific functional area of Che. https://github.com/eclipse/
 | ------------ |-------------
 | `status/need-triage` | An issue that needs to be prioritized by the triage team.
 | `status/info-needed` | More information is needed before the issue can move into the “analyzing” state for engineering.
-| `status/analyzing` | An issue has been proposed and it is currently being analyzed for effort and implementation approach.
+| `status/analyzing` | An issue has been proposed and is currently being analyzed for effort and implementation approach.
 | `status/open-for-dev` | An issue has had its specification reviewed and confirmed. Waiting for an engineer to accept the issue and take it into active development.
 | `status/in-progress` | This issue has been taken by an engineer and is under active development.
 | `status/code-review` | This issue has a pull request posted for it and is awaiting code review completion by the community.
@@ -66,8 +66,6 @@ Issues related to a specific functional area of Che. https://github.com/eclipse/
 | `lifecycle/rotten` | Denotes an issue or PR that has aged beyond stale and will be auto-closed.
 | `lifecycle/active` | Indicates that an issue or PR is actively being worked on by a contributor.
 
-
-
 ### [Sprint labels](https://github.com/eclipse/che/labels?q=sprint)
 | Label        | Description
 | ------------ |-------------
@@ -77,13 +75,15 @@ Issues related to a specific functional area of Che. https://github.com/eclipse/
 ### [Team Assignments](https://github.com/eclipse/che/labels?q=team)
 | Label        | Description
 | ------------ |-------------
-| `team/ide` | Issue to be taken by the IDE team (working on Che-theia plugins).
-| `team/ide2` | Issue to be taken by the IDE2 team (working on Che-theia plugins and extensibility).
-| `team/osio` | Issue to be taken by the che.openshift.io team (working on the integration of Che in che.openshift.io).
-| `team/languages` | Issue to be taken by the languages development team.
+| `team/controller` | Issue to be taken by the Controller team
+| `team/deploy` | Issue to be taken by the Deploy team
+| `team/devex` | Issue to be taken by the Devex team
+| `team/doc` | Issue to be taken by the Documentation team.
+| `team/editors` | Issue to be taken by the Editors team.
+| `team/hosted-che` | Issue to be taken by the Hosted Che team.
+| `team/platform` | Issue to be taken by the Platform team.
+| `team/plugins` | Issue to be taken by the Plugins team.
 | `team/che-qe` | Issue to be taken by the QE development team.
-| `team/platform` | Issue to be taken by the platform team.
-| `team/pm` | Issue to be taken by the product management team.
 
 ### [Pull Request Target](https://github.com/eclipse/che/labels?q=target)
 | Label        | Description
@@ -93,5 +93,5 @@ Issues related to a specific functional area of Che. https://github.com/eclipse/
 ### [Test failures](https://github.com/eclipse/che/labels?q=selenium)
 | Label        | Description
 | ------------ |-------------
-| `selenium/failure` | Issues that is related to a Selenium failures reported by our CI platform and our QE team.
+| `e2e-test/failure` | Issues that is related to test failures reported by the CI platform or the QE team.
 
