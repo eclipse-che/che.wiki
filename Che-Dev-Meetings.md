@@ -11,8 +11,18 @@ We really appreciate the time of all participants, so we cancel the meeting when
 We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
 A topic received after that time will be moved to the next meeting.
 
-# Next meeting August 16, 2021
-The next Che dev meeting will take place on Monday, August 16, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting September 06, 2021
+The next Che dev meeting will take place on Monday, September 06, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+
+# 30-August-2021
+## Agenda
+1. Che-docs publishing now content from release branch. The main branch can accept content for the next release.
+(Publication still executed from the master branch, but using content from the release branch) #2022  - Fabrice (5 min)
+2. SSH key creation from dashboard vs from Che Theia plugin - Sergii Kabashniuk (7min)
+3. New and noteworthy section to the community meeting - Sun (5 min)
+
+Recording: https://youtu.be/baq4snF5lA0
+
 
 # 9-August-2021
 ## Agenda
