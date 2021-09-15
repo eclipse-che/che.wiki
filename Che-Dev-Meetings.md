@@ -11,8 +11,19 @@ We really appreciate the time of all participants, so we cancel the meeting when
 We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
 A topic received after that time will be moved to the next meeting.
 
-# Next meeting September 13, 2021
-The next Che dev meeting will take place on Monday, September 13, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting September 20, 2021
+The next Che dev meeting will take place on Monday, September 20, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+
+# 13-September-2021
+## Agenda
+1. Changing time for the Che community call (30 minutes later) - Mario
+
+## New and Noteworthy
+1. Keycloak is updated from 6.0.1 to 15.0.3. [#19585](https://github.com/eclipse/che/issues/19585) - Anatolii/Olexandr
+
+Recording: https://youtu.be/DfAz5LdTL9w
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vQWA4a1N_AK7Ngrpj6LnNrxfnRvytnA5-YSGQ7RP5B4RvE3QQhpY8hdDkv-WbqbLeAI36YqgyIi8LbM/pub)
 
 # 06-September-2021
 ## Agenda
