@@ -25,8 +25,8 @@ At any time you can see what is being worked on:
 
 |         |Feature                                   | ETA      | Owner    |
 |:-------:|------------------------------------------|----------|----------|
-|:ok_hand:|[Git zero config (always use OAuth flow to auth with Git providers, git push should work out of the box)](https://github.com/eclipse/che/issues/20583)  | 2022 Q1  | @RedHat |
-|:ok_hand:|[Operator should be the only installation mechanism (via OLM for CRW, via templates for Che)](https://github.com/eclipse/che/issues/20178) | 2021 Q4 | @RedHat |
+|:ok_hand:|[Git zero config (always use OAuth flow, git push should work out of the box)](https://github.com/eclipse/che/issues/20583)  | 2022 Q1  | @RedHat |
+|:ok_hand:|[Operator should be the only installation mechanism](https://github.com/eclipse/che/issues/20178) | 2021 Q4 | @RedHat |
 |:ok_hand:|[Production-ready support for VS Code editor](https://github.com/eclipse/che/issues/20500) | 2022 Q1 | @RedHat |
 |:ok_hand:|[Production-ready support for JetBrains editor](https://github.com/eclipse/che/issues/20591) | 2022 Q1 | @RedHat |
 |:ok_hand:|[Use of the devfile universal images in Che samples](https://github.com/eclipse/che/issues/20507) | 2021 Q4 | @RedHat |
