@@ -1,5 +1,6 @@
-# Eclipse Che Roadmap
-Eclipse Che follows a 3-week sprint cycle, with a new release after every sprint. In the unfortunate case where serious issues are found after a release, a bug fix release will follow during the next sprint. During the last week of the current sprint, we review and prioritize the backlog to plan the following sprint.
+# Eclipse Che development life cycle
+
+Eclipse Che follows a 3-week sprint cycle, with a new minor release after every sprint. We also do a patch releases after the first and second week of every sprint. During the last week of the current sprint, we review and prioritize the backlog to plan the following sprint.
 
 We break the major functionality into epics that have sub-issues which may span many sprints / releases. We do our best to incorporate fully complete features in a single release, but feature complexity often requires that we break functionality across multiple releases (milestones).
 
@@ -14,66 +15,39 @@ At any time you can see what is being worked on:
 - See [issues in the current sprint](https://github.com/eclipse/che/labels/sprint%2Fcurrent).
 - See [issues planned for the following sprint](https://github.com/eclipse/che/labels/sprint%2Fnext).
 - See [PRs in code-review](https://github.com/eclipse/che/pulls?q=is%3Apr+is%3Aopen+label%3Astatus%2Fcode-review).
+- See epics with ETA [3 months](https://github.com/eclipse/che/labels/roadmap%2F3-months), [6 months](https://github.com/eclipse/che/labels/roadmap%2F6-months) and [12 months](https://github.com/eclipse/che/labels/roadmap%2F1-year)
 
-# Our plans for the next 3-12 months
+# Our plans for the next 3 months
 
-### [Roadmap 3 months](https://github.com/eclipse/che/labels/roadmap%2F3-months)
+`Updated: October 2021`
 
-### [Roadmap 6 months](https://github.com/eclipse/che/labels/roadmap%2F6-months)
+### Theme: Simple
 
-### [Roadmap 12 months](https://github.com/eclipse/che/labels/roadmap%2F1-year)
+|         |Feature                                   | ETA      | Owner    |
+|:-------:|------------------------------------------|----------|----------|
+|:ok_hand:|[Git zero config (always use OAuth flow to auth with Git providers, git push should work out of the box)](https://github.com/eclipse/che/issues/20583)  | 2022 Q1  | @RedHat |
+|:ok_hand:|[Operator should be the only installation mechanism (via OLM for CRW, via templates for Che)](https://github.com/eclipse/che/issues/20178) | 2021 Q4 | @RedHat |
+|:ok_hand:|[Production-ready support for VS Code editor](https://github.com/eclipse/che/issues/20500) | 2022 Q1 | @RedHat |
+|:ok_hand:|[Production-ready support for JetBrains editor](https://github.com/eclipse/che/issues/20591) | 2022 Q1 | @RedHat |
+|:ok_hand:|[Use of the devfile universal images in Che samples](https://github.com/eclipse/che/issues/20507) | 2021 Q4 | @RedHat |
+|:ok_hand:|[User preferences-Adding External Accounts](https://github.com/eclipse/che/issues/17954) | 2022 Q1 | @RedHat |
+|:ok_hand:|[CodeReady Workspaces next channel (aka midstream)](https://issues.redhat.com/browse/CRW-2081) | 2021 Q3 | @RedHat |
 
-# Themes
-## Ease of use
-### P1
-* Error reporting, Diagnostic Mechanism and Troubleshooting \
-We have found that currently, diagnosing problems in Che is quite difficult. Our approach is to improve logging, make it easier to collect information for reporting problems and to provide guides for troubleshooting when something goes wrong
-* Usage metrics
-We want to collect metrics on how users are using Che in order to identify what workflows are important, what works well and what needs improvement
-* Workspaces CRD and beyond
-Establish a standard custom resource definition (based on the devfile format) that describes a cloud development workspace. Provide a controller that creates a Che workspace from such a definition.
-* Smoother installation (good defaults)
-We get many questions related to installing and configuring Che. We need to work on our installer and our documentation to make this experience smoother
-* Fix dashboard workspace editing
-Make it easier to create and edit workspaces. Includes great editing support for devfiles.
-* Live tutorial documents
-Provide tutorial documents where the user can execute actions in a Che workspace just by clicking a link in the tutorial document. We used to have this in Che 6, but need the same for Theia-based workspaces.
-### P2
-* On the go workspace configuration
-The idea is to configure the workspace from inside the workspace, for example by adding additional plugins. Depending on the change, this might require a restart of the workspace.
-* Workspace state in devfile
-We would like to store more of the dynamic configuration of the workspace (for example user settings) inside the devfile in order to be able to share as much of the work environment as possible.
+### Theme: Fast
 
-## Developer experience
-### P1
-* Dogfooding (develop Che using Che)
-If we’re not using Che to develop Che, how can we convince anyone else to do so? There are a couple of roadblocks currently, for example not being able to build new images in Che. But we also need to define and simplify our processes for doing self-hosting.
-* Improve quality practices for Che and Theia
-This includes requiring docs PR’s for every code change and improved tests with the Theia editor (“definition of done”)
-### P2
-*   10 min turnaround for all changes
-The process from making a code change and being able to test this change in a realistic environment must be less than 10 mins. This will encourage doing smaller, more robust changes and attract contributors beyond the core team.
-* Enable new contributors 
-Right now, it’s very hard to just come to the Che repo and start contributing. A developer should be able to start developing any part of Che without consulting anyone on the current development team.
+|         |Feature                                   | ETA      | Owner    |
+|:-------:|------------------------------------------|----------|----------|
+|:runner: |[Warn users when they are trying to run a workspace that is likely to fail](https://github.com/eclipse/che/issues/20509)  | 2022 Q1  | @RedHat |
+|:runner: |[Faster workspace startup experience](https://github.com/eclipse/che/issues/14879) | 2022 Q1 | @RedHat |
 
-## Performance
-### P1
-* 5s workspace startup 
-Startup time should be competitive with a local IDE. Dogfooding should give us an idea what value of “5” is the correct one.
-* rsync to get faster workspace boot and multi-pod workspaces
-The performance of persistent volume implementations are not a good fit for a development environment. The idea is to use container-local volumes and to synchronize those volumes with persistent storage elsewhere.
-* High latency user experience in the browser
-The behaviour of the IDE is confusing when there is high network latency. We need to make degrade gracefully and make the user aware of the problem.
-* Scalability, Performance and Working with high latency
-We need to provide guidelines for what the requirements are with respect to memory, number of cores and network bandwidth and latency.
-### P2
-* Che plugins caching mechanism
-Che plugin contents are usually downloaded from third party sites, for example a github release page. Providing a “local” cache (and possibly prepopulating it) would improve workspace startup time and improve reliability. 
+### Theme: Cloud Native
 
-## Hybrid Cloud
-### P1
-* Building container images in the inner loop
-In order to be a true hybrid cloud IDE, we need to be able to build images inside Che. This is also necessary to do self hosting.
+|         |Feature                                   | ETA      | Owner    |
+|:-------:|------------------------------------------|----------|----------|
+|:cloud:  |[Production-ready devfile v2 based workspaces through the DevWorkspace Operator](https://github.com/eclipse/che/issues/17307)  | 2021 Q4  | @RedHat |
+|:cloud:  |[Keycloak dependency removal (users are Kube users)](https://github.com/eclipse/che/issues/19182)  | 2021 Q4  | @RedHat |
+|:cloud:  |[Better workspace startup failure metrics](https://github.com/eclipse/che/issues/20261)  | 2021 Q4  | @RedHat |
+
 
 # Past Releases
 
