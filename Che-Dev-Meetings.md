@@ -11,8 +11,22 @@ We really appreciate the time of all participants, so we cancel the meeting when
 We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
 A topic received after that time will be moved to the next meeting.
 
-# Next meeting October 11, 2021
-The next Che dev meeting will take place on Monday, October 11, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting October 25, 2021
+The next Che dev meeting will take place on Monday, October 25, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+
+# 18-October-2021
+## Agenda
+1. VS Code support: what workspace model? Discussing options for https://github.com/eclipse/che/issues/20435 - Mario
+
+## New and Noteworthy
+1. [New factory link parameter to specify the editor](https://github.com/eclipse/che/issues/20508) [demo link](https://www.youtube.com/watch?v=AxR5QIoUFOQ) - Florent
+2. [Enhancements in the way how OAuth2 providers can be configured](https://github.com/eclipse/che/issues/20496) - Sergii Kabashniuk
+3. [Update OpenShift connector VS Code extension to v0.2.9](https://github.com/eclipse-che/che-plugin-registry/pull/1067) - Igor Vinokur
+4. [Update go version to v1.17 in plugin sidecar and getting started sample](https://github.com/eclipse-che/che-devfile-registry/pull/482) - Igor Vinokur
+
+Recording: https://youtu.be/BWDctaVEgpc
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vTAittds4cBYb0URqlWs_XnE7rMZfbxs8n_p7eI9crNvahENz-nTpbEHbIz5KtOSnKpngt6RRF0KxJc/pub)
 
 # 20-September-2021
 ## Agenda
