@@ -19,7 +19,7 @@ The next Che dev meeting will take place on Monday, October 25, 2021. You are we
 1. VS Code support: what workspace model? Discussing options for https://github.com/eclipse/che/issues/20435 - Mario
 
 ## New and Noteworthy
-1. [New factory link parameter to specify the editor](https://github.com/eclipse/che/issues/20508) [demo link](https://www.youtube.com/watch?v=AxR5QIoUFOQ) - Florent
+1. [New factory link parameter to specify the editor](https://github.com/eclipse/che/issues/20508). [demo link](https://www.youtube.com/watch?v=AxR5QIoUFOQ) - Florent
 2. [Enhancements in the way how OAuth2 providers can be configured](https://github.com/eclipse/che/issues/20496) - Sergii Kabashniuk
 3. [Update OpenShift connector VS Code extension to v0.2.9](https://github.com/eclipse-che/che-plugin-registry/pull/1067) - Igor Vinokur
 4. [Update go version to v1.17 in plugin sidecar and getting started sample](https://github.com/eclipse-che/che-devfile-registry/pull/482) - Igor Vinokur
