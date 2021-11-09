@@ -11,8 +11,19 @@ We really appreciate the time of all participants, so we cancel the meeting when
 We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
 A topic received after that time will be moved to the next meeting.
 
-# Next meeting November 8, 2021
-The next Che dev meeting will take place on Monday, November 8, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting November 15, 2021
+The next Che dev meeting will take place on Monday, November 15, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+
+# 8-November-2021
+## Agenda
+1. Enable 'Try in Web IDE GitHub action' in every Eclipse Che related repository [#20644](https://github.com/eclipse/che/issues/20664) - Ilya
+2. Remove Hosted Che team from the upstream issue triage - Ilya
+3. [Rotating system to choose a moderator of the Che Community Call](https://docs.google.com/spreadsheets/d/1qw2ZxFSKmx7cnyAIB-ejrGVhlwRy-lVDudYQIAml_QM/edit?usp=sharing) - Valerii
+4. [area/doc](https://github.com/eclipse/che/issues?q=is%3Aopen+is%3Aissue+label%3Aarea%2Fdoc) label - Fabrice
+
+Recording: https://youtu.be/YGO9rcsEivE
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vT0YPF7RT1ln6ykqq3mSOKHqNZqcB5rzu9EtnMA6PAqGekKt6Slfc3Amxsk8xwEBfTMb2p9vOm_vVkS/pub)
 
 # 25-October-2021
 
