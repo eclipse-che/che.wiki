@@ -28,7 +28,7 @@ At the end of their working day the curator reports the triage summary in the [E
 The curator changes every day. We are currently doing a bi-weekly rotation by Che teams:
 
 **Week 0 (even weeks)**
-- Monday: Hosted Che
+- Monday: ?
 - Tuesday: Platform
 - Wednesday: Deploy
 - Thursday: Productization + Community Enabler (Sun)
