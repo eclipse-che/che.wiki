@@ -31,7 +31,7 @@ The curator changes every day. We are currently doing a bi-weekly rotation by Ch
 - Monday: ?
 - Tuesday: Platform
 - Wednesday: Deploy
-- Thursday: Productization + Community Enabler (Sun)
+- Thursday: Productization
 - Friday: Controller
 
 **Week 1 (odd weeks)**
