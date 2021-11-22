@@ -11,8 +11,16 @@ We really appreciate the time of all participants, so we cancel the meeting when
 We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
 A topic received after that time will be moved to the next meeting.
 
-# Next meeting November 22, 2021
-The next Che dev meeting will take place on Monday, November 22, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting November 29, 2021
+The next Che dev meeting will take place on Monday, November 29, 2021. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+
+# 22-November-2021
+## Agenda
+1. Remove ‘Hosted Che’ from the triage process, and find a replacement - https://github.com/eclipse/che/wiki/Issue-Tracking#triage-c - Ilya
+
+Recording: https://youtu.be/62FbrKq_ULs
+
+Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vRVB_rUbX4L8i0vcxd5A5yrn9qfiwTseZuXmSybjnj5SgwVnlamiDHi0F628ss1s6OHqYLOnz8aedgG/pub)
 
 # 15-November-2021
 ## Agenda
