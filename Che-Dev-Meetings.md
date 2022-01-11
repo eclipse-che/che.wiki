@@ -11,8 +11,18 @@ We really appreciate the time of all participants, so we cancel the meeting when
 We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
 A topic received after that time will be moved to the next meeting.
 
-# Next meeting January 10, 2022
-The next Che dev meeting will take place on Monday, January 10, 2022. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+# Next meeting January 17, 2022
+The next Che dev meeting will take place on Monday, January 17, 2022. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+
+# 10-January-2022
+## Agenda
+1. Should the Eclipse Che hotfix releases be performed on demand, instead of a fixed schedule? They are of no use for downstream project - Mykhailo
+2. DevWorkspace articles publishing planning update - https://github.com/eclipse-che/blog/issues/19 - Ilya
+3. CRW will not enable devworkspace engine until 2.16 (Che continues to move to devworkspace in 7.42) - Mario
+
+Recording: https://youtu.be/qP833DQ3JrU
+
+Minutes: [Google doc](https://docs.google.com/document/u/1/d/e/2PACX-1vRM5oj1iA_7qefLAt0-_EhznWUAKt_IcsyJWxZVZCtCjC-k93f1DK9YVL3ku26DPeE0zBCEkobjPzbs/pub)
 
 # 22-November-2021
 ## Agenda
