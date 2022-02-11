@@ -23,7 +23,7 @@ The next Che dev meeting will take place on Monday, February 14, 2022. You are w
 3. Samples for blog posts - https://github.com/che-samples ? related to the `reviewing PR` blog post  - https://github.com/dkwon17/food-api-example - https://github.com/eclipse-che/blog/issues/19 
 
 Recording: https://youtu.be/ELparpD3t2I
-Minutes:  [Google doc](https://docs.google.com/document/d/1BPF3tZx0dLIhu0fsZ8-FqPGW1JX6nD0QFoaL_enkV_o/edit?usp=sharing)
+Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vSLYeLSa-mD1xgtzuXGyudLbNKPqt3qe-wUNp3gADYpytgOjWf0thzxW3b-Tw_YKbr0NbpYZY1LClB4/pub)
 
 # 24-January-2022
 ## Agenda
