@@ -14,6 +14,18 @@ A topic received after that time will be moved to the next meeting.
 # Next meeting February 14, 2022
 The next Che dev meeting will take place on Monday, February 14, 2022. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
+
+# 14-February-2022
+
+## Agenda
+
+* Disabling “OAuth App access restrictions” for che-incubator. Related to https://github.com/eclipse-che/blog/pull/23.
+* February 28 facilitator.
+
+Recording: https://youtu.be/N_1aKXOn-U4
+Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vRQO3iyI1fUx_6f9jZJBQwcyV9mV11SO_PJ91wOXAAJvwyWFLDtxyUT0bgAuZKbL22dGiM7RrFs7T1i/pub)
+
+
 # 07-February-2022
 
 ## Agenda
