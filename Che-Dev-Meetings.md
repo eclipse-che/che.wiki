@@ -16,20 +16,19 @@ The next Che dev meeting will take place on Monday, February 14, 2022. You are w
 
 # 21-February-2022
 
-Cancelled (empty agenda).
+* Cancelled (empty agenda).
 
-Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vSph4ngptcAgL4-5cqDpqhDtzifqRhLJw9EYP_l3Yx5AOMH_vuu6xagrPf5S51uNbKdhTD-zoYm18Yu/pub)
+* Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vSph4ngptcAgL4-5cqDpqhDtzifqRhLJw9EYP_l3Yx5AOMH_vuu6xagrPf5S51uNbKdhTD-zoYm18Yu/pub)
 
 # 14-February-2022
 
 ## Agenda
 
-* Disabling “OAuth App access restrictions” for che-incubator. Related to https://github.com/eclipse-che/blog/pull/23.
-* February 28 facilitator.
+1. Disabling “OAuth App access restrictions” for che-incubator. Related to https://github.com/eclipse-che/blog/pull/23.
+2. February 28 facilitator.
 
-Recording: https://youtu.be/N_1aKXOn-U4
-
-Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vRQO3iyI1fUx_6f9jZJBQwcyV9mV11SO_PJ91wOXAAJvwyWFLDtxyUT0bgAuZKbL22dGiM7RrFs7T1i/pub)
+* Recording: https://youtu.be/N_1aKXOn-U4
+* Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vRQO3iyI1fUx_6f9jZJBQwcyV9mV11SO_PJ91wOXAAJvwyWFLDtxyUT0bgAuZKbL22dGiM7RrFs7T1i/pub)
 
 
 # 07-February-2022
@@ -40,9 +39,8 @@ Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vRQO3iyI1fUx_
 2. EclipseSource and Eclipse Che - https://eclipsesource.com/technology/eclipse-che/ 
 3. Samples for blog posts - https://github.com/che-samples ? related to the `reviewing PR` blog post  - https://github.com/dkwon17/food-api-example - https://github.com/eclipse-che/blog/issues/19 
 
-Recording: https://youtu.be/ELparpD3t2I
-
-Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vSLYeLSa-mD1xgtzuXGyudLbNKPqt3qe-wUNp3gADYpytgOjWf0thzxW3b-Tw_YKbr0NbpYZY1LClB4/pub)
+* Recording: https://youtu.be/ELparpD3t2I
+* Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vSLYeLSa-mD1xgtzuXGyudLbNKPqt3qe-wUNp3gADYpytgOjWf0thzxW3b-Tw_YKbr0NbpYZY1LClB4/pub)
 
 # 24-January-2022
 ## Agenda
