@@ -28,6 +28,7 @@ Minutes: [Google doc](https://docs.google.com/document/d/e/2PACX-1vSph4ngptcAgL4
 * February 28 facilitator.
 
 Recording: https://youtu.be/N_1aKXOn-U4
+
 Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vRQO3iyI1fUx_6f9jZJBQwcyV9mV11SO_PJ91wOXAAJvwyWFLDtxyUT0bgAuZKbL22dGiM7RrFs7T1i/pub)
 
 
@@ -40,6 +41,7 @@ Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vRQO3iyI1fUx_
 3. Samples for blog posts - https://github.com/che-samples ? related to the `reviewing PR` blog post  - https://github.com/dkwon17/food-api-example - https://github.com/eclipse-che/blog/issues/19 
 
 Recording: https://youtu.be/ELparpD3t2I
+
 Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vSLYeLSa-mD1xgtzuXGyudLbNKPqt3qe-wUNp3gADYpytgOjWf0thzxW3b-Tw_YKbr0NbpYZY1LClB4/pub)
 
 # 24-January-2022
