@@ -12,7 +12,7 @@ We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://
 A topic received after that time will be moved to the next meeting.
 
 # Next meeting March 14, 2022
-The next Che dev meeting will take place on Monday, February 14, 2022. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
+The next Che dev meeting will take place on Monday, March 14, 2022. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing)
 
 # 21-February-2022
 
