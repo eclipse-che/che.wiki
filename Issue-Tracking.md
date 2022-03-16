@@ -28,18 +28,18 @@ At the end of their working day the curator reports the triage summary in the [E
 The curator changes every day. We are currently doing a bi-weekly rotation by Che teams:
 
 **Week 0 (even weeks)**
-- Monday: PM
-- Tuesday: Platform
-- Wednesday: Deploy
-- Thursday: Productization
-- Friday: Controller
+- Monday: @l0rd
+- Tuesday: @sparkoo
+- Wednesday: @themr0c
+- Thursday: @nickboldt
+- Friday: @amisevsk
 
 **Week 1 (odd weeks)**
-- Monday: Plugins
-- Tuesday: Editors
-- Wednesday: Devex
-- Thursday: QE
-- Friday: Documentation
+- Monday: @ibuziuk
+- Tuesday: @dkwon17
+- Wednesday: @benoitf
+- Thursday: @ScrewTSW
+- Friday: @Kasturi1820
 
 You can request to be added to the curators list on the [Eclipse Che mattermost channel](https://mattermost.eclipse.org/eclipse/channels/eclipse-che) or by sending an email to the che-dev@eclipse.org mailing list.
 
