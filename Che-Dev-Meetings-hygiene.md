@@ -20,10 +20,16 @@
 
 ### Archive the meeting doc
 
-1. Make a copy of the google doc into this [archived gdrive folder](https://drive.google.com/drive/folders/1C6R5TBPwW2FOa7OiXb6almmwv8uCpfsr?usp=sharing), publish the doc and copy the link to the meeting google doc `Archived community call notes and minutes` section.
-2. Update the meeting google doc with the next meeting date and time
-3. Update the meeting google doc replacing sections Topics, Attendees, etc. with the sections from this [template gdoc](https://docs.google.com/document/d/18M8ND165sxo0IkfeblVn64B6eVxIOoaKp7AmDqMJSe0/edit?usp=sharing)
+**Note:** for making a copy of a meeting doc, make sure that you are using your personal Google account, and not a corporate one (e.g. Red Hat). This is important for making the published doc accessible for everyone and not for the corporate domain members only.
 
+1. Open the [archived](https://drive.google.com/drive/folders/1C6R5TBPwW2FOa7OiXb6almmwv8uCpfsr?usp=sharing) Google doc folder and add it to your Starred Google docs folders. If you don’t have access to that folder ping [@sunix](https://mattermost.eclipse.org/eclipse/messages/@sunix) on mattermost.
+2. Make a copy of the Google doc: `Menu>File>Make a copy` (remove `Copy of` prefix) and save it to the [archived](https://drive.google.com/drive/folders/1C6R5TBPwW2FOa7OiXb6almmwv8uCpfsr?usp=sharing) folder that you just added to your Starred Google docs.
+3. Publish the archived doc: `Menu > File > Published to the web`. Copy its URL to use in the steps described below.
+
+### Prepare the original doc for the next meeting
+1. Paste the archived doc URL to the original doc, in the “Archived community call notes and minutes” section. Pay attention to name the link with the right date.
+2. Update the doc title and the first line with the date of the next call.
+3. Reset the content from “Topic” to “Chat room snapshot” using [this template](https://docs.google.com/document/d/18M8ND165sxo0IkfeblVn64B6eVxIOoaKp7AmDqMJSe0/edit?usp=sharing)
 
 ### Update the [Che Dev Meetings wiki page](https://github.com/eclipse/che/wiki/Che-Dev-Meetings)
 1. Create a section for the most recent meeting
