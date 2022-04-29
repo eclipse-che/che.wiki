@@ -11,8 +11,17 @@ We really appreciate the time of all participants, so we cancel the meeting when
 We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
 A topic received after that time will be moved to the next meeting.
 
-# Next meeting April 25, 2022
-The next Che dev meeting will take place on Monday, April 25, 2022. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing). Remember: no topics, no call.
+# Next meeting May 2, 2022
+The next Che dev meeting will take place on Monday, May 2, 2022. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing). Remember: no topics, no call.
+
+# 25-April-2022
+
+## Agenda
+
+1. Git setup flow: past, current and future flow. Related to https://github.com/eclipse/che/issues/20583
+
+* Recording: https://youtu.be/doQ01CZpzFk
+* Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vSAnARUWJ35q1D6Bp1frm7TjQk7a-Dq88jKzKWR6lZQlx-2LULQrrzVSSWAgZWGaPeWKze5Ve1mPWCu/pub)
 
 # 14-February-2022
 
