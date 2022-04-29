@@ -41,10 +41,10 @@
 1. In the Bluejeans account used to run the meeting - access the recordings page
 2. Make the recording globally viewable, and enable downloading
 3. Download the video, and upload it to YouTube under the Che account
-4. Add the meeting to the "Che meetings" playlist, change the title to "Che Community Meeting $DATE", and include the agenda in the description
-5. In "Advanced settings" set the license to Creative Commons
+4. Add the meeting to the `Che meetings` playlist, change the title to `Che Community Meeting $DATE`, and include the agenda in the description
+5. In `Advanced settings` set the license to Creative Commons
 
-### Post meeting minutes to mailing list
+### Post meeting minutes to the mailing list
 
 Write an email to che-dev including the agenda, a link to the agenda and notes, and a link to the video
 
