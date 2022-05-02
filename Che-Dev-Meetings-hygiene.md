@@ -36,7 +36,7 @@
 
 1. Open the [archived](https://drive.google.com/drive/folders/1C6R5TBPwW2FOa7OiXb6almmwv8uCpfsr?usp=sharing) Google doc folder and add it to your Starred Google docs folders. If you don’t have access to that folder ping [@sunix](https://mattermost.eclipse.org/eclipse/messages/@sunix) on mattermost.
 2. Make a copy of the Google doc: `Menu>File>Make a copy` (remove `Copy of` prefix) and save it to the [archived](https://drive.google.com/drive/folders/1C6R5TBPwW2FOa7OiXb6almmwv8uCpfsr?usp=sharing) folder that you just added to your Starred Google docs.
-3. Publish the archived doc: `Menu > File > Published to the web`. Copy its URL to use in the steps described below.
+3. Publish the archived doc: `Menu > File > Published to the web`. Copy its URL to use in the steps described below. (:warning: publishing is currently allowed if logged-in with a Red Hat google account only).
 4. Paste the archived doc URL to the original doc, in the `Archived community call notes and minutes` section. Pay attention to name the link with the right date.
 
 ### Prepare the original doc for the next meeting
