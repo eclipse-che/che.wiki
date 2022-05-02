@@ -1,20 +1,32 @@
 # Managing the Che community meetings
 
-## Before a meeting
+## The week before the meeting
 
-1. One week before the meeting, send out a reminder email to che-dev soliciting agenda items for agenda (include link to agenda doc)
-2. Contact PM and tech leads to see if there are any topics they would like to propose
-3. Look at Github for major features that have landed, or are in design & review phase, and contact the reporter to ask if they would like to discuss the topic on the meeting
+1. The week before the meeting, on Thursday, send out a reminder email to [che-dev](https://accounts.eclipse.org/mailing-list/che-dev) soliciting agenda items for agenda (include [link to agenda doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit))
+2. Contact PMs and tech leads to see if there are any topics they would like to propose
+3. Look at [GitHub latest release notes](https://github.com/eclipse/che/releases) for major features that have landed, or are in design & review phase, and contact the reporter to ask if they would like to discuss the topic on the meeting
 4. Review list of Che community users and plan at least one Community Spotlight session per month - it's best to try to schedule out ~3 months, and mix OEMs, users, and active community developers for the Community Spotlight.  
-5. Ensure that details for joining the meeting in the Che Dev Meetings wiki page are correct
+5. Ensure that [details for joining the meeting in the Che Dev Meetings wiki page](https://github.com/eclipse/che/wiki/Che-Dev-Meetings#next-meeting) are correct
 
-## During a meeting
+## The day of the meeting
 
-1. Join promptly on time!
+1. Fill in the "Releases" and "Previous and upcoming events" sections in the [agenda doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit).
+2. Ensure that there is at least one person helping take notes from the meeting (ask @benoitf) - the minutes are very valuable for those who did not attend
+3. Join promptly on time!
 2. Start recording before introducing the meeting
 3. At the start of the meeting, say "welcome to the Che Community Meeting for $DATE"
-4. Ensure that there is at least one person helping take notes from the meeting - the minutes are very valuable for those who did not attend
+4. Share the screen with the [agenda doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit) and share the link to the agenda in the BlueJeans chat.
 5. After the agenda items, ask for any other items or questions, and solicit agenda items for future meetings, before closing the meeting
+6. At the end of the call - don’t forget to stop the recording.
+
+### Hints
+
+* Make sure your internet connection will be stable during the meeting. For example, it doesn’t depend on an electricity cut-off or prepare a backup with a mobile phone connection.
+* Make sure you’re logged in to BlueJeans to be able to start the recording.
+* If possible use two BlueJeans windows on different monitors in order to see the participants while sharing the screen.
+* Turn off your microphone when another speaker is speaking.
+* Keep track of time. A call should last no longer than 1 hour.
+
 
 ## After the Che Dev Meeting
 
