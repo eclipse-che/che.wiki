@@ -11,19 +11,19 @@ We really appreciate the time of all participants, so we cancel the meeting when
 We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
 A topic received after that time will be moved to the next meeting.
 
-# Next meeting May 9, 2022
-The next Che dev meeting will take place on Monday, May 9, 2022. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing). Remember: no topics, no call.
+## Next meeting
+The next Che dev meeting will take place on **Monday, May 9, 2022**. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing). Remember: no topics, no call.
+
+## Previous meetings
 
 # 02-May-2022
 
-## Agenda
+# Agenda
 
 1. Starting a workspace from the devfile editor and alternatives. Related to https://github.com/eclipse/che/issues/21340 and https://github.com/eclipse/che/issues/18671.
 
-
 * Recording: 
 * Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vTrVx-zhf2SKV9uAVorSm2bQs2WefO09NVzoaN3EPfcJus_6wqM33OETpTJx5brZFQk71fgH9sKI9fx/pub)
-
 
 # 25-April-2022
 
@@ -43,7 +43,6 @@ The next Che dev meeting will take place on Monday, May 9, 2022. You are welcome
 
 * Recording: https://youtu.be/N_1aKXOn-U4
 * Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vRQO3iyI1fUx_6f9jZJBQwcyV9mV11SO_PJ91wOXAAJvwyWFLDtxyUT0bgAuZKbL22dGiM7RrFs7T1i/pub)
-
 
 # 07-February-2022
 
