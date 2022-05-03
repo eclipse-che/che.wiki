@@ -22,7 +22,7 @@ The next Che dev meeting will take place on **Monday, May 9, 2022**. You are wel
 
 1. Starting a workspace from the devfile editor and alternatives. Related to https://github.com/eclipse/che/issues/21340 and https://github.com/eclipse/che/issues/18671.
 
-* Recording: 
+* Recording: https://youtu.be/BeyZ2dtG4pI
 * Minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vTrVx-zhf2SKV9uAVorSm2bQs2WefO09NVzoaN3EPfcJus_6wqM33OETpTJx5brZFQk71fgH9sKI9fx/pub)
 
 # 25-April-2022
