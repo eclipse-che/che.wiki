@@ -16,6 +16,15 @@ The next Che dev meeting will take place on **Monday, May 9, 2022**. You are wel
 
 ## Previous meetings
 
+# 09-May-2022
+
+# Agenda
+
+1. CheCluster API v2 PR #1324 - https://github.com/eclipse-che/che-operator/pull/1324 - Anatolii Bazko
+
+* Recording: https://youtu.be/elMRWyCxRuE
+* Minutes:  [Google doc](https://docs.google.com/document/d/1F6nvDS7baDrC_ST5QClx7fFfNjYDGcdUhPQGtqWwkA8/edit?usp=sharing)
+
 # 02-May-2022
 
 # Agenda
