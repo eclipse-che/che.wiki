@@ -4,7 +4,7 @@ These conference calls are meant for the Che adopters and contributors to chat a
 It's open to anyone interested. You don't need to have a long history with Che to attend the talk, listen, and ask relevant questions.
 
 ## When and Where ##
-These meetings take place every [Monday, 7:30 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A30+AM+PST). You can be part of the meeting (mic + chat + video cam) with [BlueJeans](https://bluejeans.com/5923134668). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). Please reach [sunix](https://mattermost.eclipse.org/eclipse/messages/@sunix) in Mattermost to be added to the calendar event. [ical](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics)
+These meetings take place every [Monday, 7:30 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A30+AM+PST). You can be part of the meeting (mic + chat + video cam) with [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). Please reach [sunix](https://mattermost.eclipse.org/eclipse/messages/@sunix) in Mattermost to be added to the calendar event. [ical](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics)
 
 ## Cancellation Policy ##
 We really appreciate the time of all participants, so we cancel the meeting when there are no topics in our agenda.  
