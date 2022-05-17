@@ -16,6 +16,8 @@ The next Che dev meeting will take place on **Monday, May 16, 2022**. You are we
 
 ## Previous meetings
 
+See [Previous meeting archives](https://drive.google.com/drive/u/1/folders/1C6R5TBPwW2FOa7OiXb6almmwv8uCpfsr)
+
 # 16-May-2022
 
 # Agenda
