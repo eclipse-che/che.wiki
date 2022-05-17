@@ -16,6 +16,14 @@ The next Che dev meeting will take place on **Monday, May 16, 2022**. You are we
 
 ## Previous meetings
 
+# 16-May-2022
+
+# Agenda
+
+1. Che Platform team knowledge transfer - Max Shaposhnik
+
+* Recording & minutes:  [Google doc](https://docs.google.com/document/d/1o05EccMCvXEz1u-UL3M7teBOJiHkb2FcRRbkC2o2T8I/edit)
+
 # 09-May-2022
 
 # Agenda
