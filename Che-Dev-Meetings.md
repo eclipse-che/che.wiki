@@ -18,6 +18,14 @@ The next Che dev meeting will take place on **Monday**. You are welcome to add t
 
 See [Previous meeting archives](https://drive.google.com/drive/u/1/folders/1C6R5TBPwW2FOa7OiXb6almmwv8uCpfsr)
 
+# 25-July-2022
+
+# Agenda
+
+1. Deprecation CheCluster API v1 [#21579](https://github.com/eclipse/che/issues/21579) - Anatolii Bazko
+
+* Recording & minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vSkx6Z7i_cKYEJFdH05Ed39hpi8B60wtHN4AhMycWng6n77YIv74PDK9mWjGtj44PEK9HEs7j-Tgz1G/pub)
+
 # 16-May-2022
 
 # Agenda
