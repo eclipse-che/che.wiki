@@ -14,39 +14,40 @@ At any time you can see what is being worked on:
 - See [high level planning per sprint per team](https://github.com/eclipse/che/labels/kind%2Fplanning)
 - See [issues in the current sprint](https://github.com/eclipse/che/labels/sprint%2Fcurrent).
 - See [issues planned for the following sprint](https://github.com/eclipse/che/labels/sprint%2Fnext).
-- See [PRs in code-review](https://github.com/eclipse/che/pulls?q=is%3Apr+is%3Aopen+label%3Astatus%2Fcode-review).
 - See epics with ETA [3 months](https://github.com/eclipse/che/labels/roadmap%2F3-months), [6 months](https://github.com/eclipse/che/labels/roadmap%2F6-months) and [12 months](https://github.com/eclipse/che/labels/roadmap%2F1-year)
 
 # Our plans for the next 3 months
 
-`Updated: October 2021`
+`Updated: August 2022`
 
 ### Theme: Simple
 
 |         |Feature                                   | ETA      | Owner    |
 |:-------:|------------------------------------------|----------|----------|
-|:ok_hand:|[Git zero config (always use OAuth flow, git push should work out of the box)](https://github.com/eclipse/che/issues/20583)  | 2022 Q1  | @RedHat |
-|:ok_hand:|[Operator should be the only installation mechanism](https://github.com/eclipse/che/issues/20178) | 2021 Q4 | @RedHat |
-|:ok_hand:|[Production-ready support for VS Code editor](https://github.com/eclipse/che/issues/20500) | 2022 Q1 | @RedHat |
-|:ok_hand:|[Production-ready support for JetBrains editor](https://github.com/eclipse/che/issues/20591) | 2022 Q1 | @RedHat |
-|:ok_hand:|[Use of the devfile universal images in Che samples](https://github.com/eclipse/che/issues/20507) | 2021 Q4 | @RedHat |
-|:ok_hand:|[User preferences-Adding External Accounts](https://github.com/eclipse/che/issues/17954) | 2022 Q1 | @RedHat |
-|:ok_hand:|[CodeReady Workspaces next channel (aka midstream)](https://issues.redhat.com/browse/CRW-2081) | 2021 Q3 | @RedHat |
+|:ok_hand:|[Git zero config (always use OAuth flow, git push should work out of the box)](https://github.com/eclipse/che/issues/20583)  | 2022 Q3 | @RedHat |
+|:ok_hand:|[Production-ready support for VS Code editor](https://github.com/eclipse/che/issues/20500) | 2022 Q3 | @RedHat |
+|:ok_hand:|[Support inner loop Kubernetes and OpenShift components](https://github.com/eclipse/che/issues/17894) | 2022 Q3 | @RedHat |
+|:ok_hand:|[Decommissioning PostgreSQL database](https://github.com/eclipse/che/issues/21374) | 2022 Q4 | @RedHat |
+|:ok_hand:|[Improve Devfile editing UX](https://github.com/eclipse/che/issues/21606) | 2022 Q4 | @RedHat |
 
 ### Theme: Fast
 
 |         |Feature                                   | ETA      | Owner    |
 |:-------:|------------------------------------------|----------|----------|
-|:runner: |[Warn users when they are trying to run a workspace that is likely to fail](https://github.com/eclipse/che/issues/20509)  | 2022 Q1  | @RedHat |
-|:runner: |[Faster workspace startup experience](https://github.com/eclipse/che/issues/14879) | 2022 Q1 | @RedHat |
+|:runner: |[Che browser extension](https://github.com/eclipse/che/issues/11584) | 2022 Q4 | @RedHat |
+|:runner: |[Warn users when they are trying to run a workspace that is likely to fail](https://github.com/eclipse/che/issues/20509) | 2022 Q4 | @RedHat |
+|:runner: |[Support of multiple running workspaces in async mode](https://github.com/eclipse/che/issues/21156) | 2022 Q4 | @RedHat |
+
 
 ### Theme: Cloud Native
 
 |         |Feature                                   | ETA      | Owner    |
 |:-------:|------------------------------------------|----------|----------|
-|:cloud:  |[Production-ready devfile v2 based workspaces through the DevWorkspace Operator](https://github.com/eclipse/che/issues/17307)  | 2021 Q4  | @RedHat |
-|:cloud:  |[Keycloak dependency removal (users are Kube users)](https://github.com/eclipse/che/issues/19182)  | 2021 Q4  | @RedHat |
-|:cloud:  |[Better workspace startup failure metrics](https://github.com/eclipse/che/issues/20261)  | 2021 Q4  | @RedHat |
+|:cloud: |[When a devfile is not present Che should include a UDI based dev container in the workspace](https://github.com/eclipse/che/issues/21340) | 2022 Q3 | @RedHat |
+|:cloud: |[Support containerContribution component type in DevWorkspace](https://github.com/devfile/devworkspace-operator/issues/656)| 2022 Q3 | @RedHat |
+|:cloud: |[Allow admins to change workspace inactivity and run timeout](https://github.com/eclipse/che/issues/21390)| 2022 Q3 | @RedHat |
+|:cloud: | [Handle gracefully Devfiles with a version not supported by Che](https://github.com/eclipse/che/issues/20738) | 2022 Q4 | @RedHat |
+
 
 
 # Past Releases
