@@ -43,10 +43,8 @@ At any time you can see what is being worked on:
 
 |         |Feature                                   | ETA      | Owner    |
 |:-------:|------------------------------------------|----------|----------|
-|:cloud: |[When a devfile is not present Che should include a UDI based dev container in the workspace](https://github.com/eclipse/che/issues/21340) | 2022 Q3 | @RedHat |
-|:cloud: |[Support containerContribution component type in DevWorkspace](https://github.com/devfile/devworkspace-operator/issues/656)| 2022 Q3 | @RedHat |
-|:cloud: |[Allow admins to change workspace inactivity and run timeout](https://github.com/eclipse/che/issues/21390)| 2022 Q3 | @RedHat |
-|:cloud: | [Handle gracefully Devfiles with a version not supported by Che](https://github.com/eclipse/che/issues/20738) | 2022 Q4 | @RedHat |
+|:cloud: |[When a devfile is not present use a UDI based dev container](https://github.com/eclipse/che/issues/21340) | 2022 Q3 | @RedHat |
+|:cloud: | [Handle gracefully when an invalid devfile is found in a git repo](https://github.com/eclipse/che/issues/20738) | 2022 Q4 | @RedHat |
 
 
 
