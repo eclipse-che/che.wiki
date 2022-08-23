@@ -18,6 +18,15 @@ The next Che dev meeting will take place on **Monday**. You are welcome to add t
 
 See [Previous meeting archives](https://drive.google.com/drive/u/1/folders/1C6R5TBPwW2FOa7OiXb6almmwv8uCpfsr)
 
+# 22-August-2022
+
+# Agenda
+
+1. Failed to start a workspace on minikube [#21643](https://github.com/eclipse/che/issues/21643) - Anatolii Bazko
+2. How to define a custom IDE in a devfile [#21634](https://github.com/eclipse/che/issues/21634) - Deel96
+
+* Recording & minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vT2Jk3Ihac07lRzBIpNQqN5MKW2TmkoL8qMj-ezhpqeY7OnQIW4G6CIkAEHSwtZYX64w2C58OLGd3oG/pub)
+
 # 25-July-2022
 
 # Agenda
