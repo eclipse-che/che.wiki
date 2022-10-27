@@ -4,7 +4,7 @@ These conference calls are meant for the Che adopters and contributors to chat a
 It's open to anyone interested. You don't need to have a long history with Che to attend the talk, listen, and ask relevant questions.
 
 ## When and Where ##
-These meetings take place every [Monday, 7:30 AM PST](https://www.wolframalpha.com/input/?i=Monday+7%3A30+AM+PST). You can be part of the meeting (mic + chat + video cam) with [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). Please reach [sunix](https://mattermost.eclipse.org/eclipse/messages/@sunix) in Mattermost to be added to the calendar event. [ical](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics)
+These meetings take place every [third Monday of the month at 7:30 AM PST](https://www.wolframalpha.com/input?i=third+Monday+of+the+month+7%3A30+AM+PST) (it's 4:30 PM CEST). You can be part of the meeting (mic + chat + video cam) with [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). Please reach [mario](https://mattermost.eclipse.org/eclipse/messages/@mario) in Mattermost to be added to the calendar event. [ical](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics)
 
 ## Cancellation Policy ##
 We really appreciate the time of all participants, so we cancel the meeting when there are no topics in our agenda.  
@@ -12,7 +12,7 @@ We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://
 A topic received after that time will be moved to the next meeting.
 
 ## Next meeting
-The next Che dev meeting will take place on October 10th on **Monday**. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing). Remember: no topics, no call.
+The next Che dev meeting will take place on November 21st. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing). Remember: no topics, no call.
 
 ## Previous meetings
 
