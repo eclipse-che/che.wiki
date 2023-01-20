@@ -9,7 +9,7 @@ New issues are automatically labeled with [*status/need-triage*](https://github.
 
 ### Triage process
 
-All issues labelled [*status/need-triage*](https://github.com/eclipse/che/labels/status%2Fneed-triage) are reviewed daily by a curator and the process to triage an issue consist in:
+All issues labelled [*status/need-triage*](https://github.com/eclipse/che/labels/status%2Fneed-triage) are reviewed daily by a curator and the process to triage an issue is:
 
 1. Verify:
     - the issue is not a **duplicate**
