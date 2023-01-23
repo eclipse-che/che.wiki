@@ -37,7 +37,7 @@ The curator changes every day. We are currently doing a bi-weekly rotation by Ch
 **Week 1 (odd weeks)**
 - Monday: @ibuziuk
 - Tuesday: @dkwon17
-- Wednesday: @benoitf
+- Wednesday: @dmytro-ndp
 - Thursday: @ScrewTSW
 - Friday: @Kasturi1820
 
