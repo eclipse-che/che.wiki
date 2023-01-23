@@ -29,7 +29,7 @@ The curator changes every day. We are currently doing a bi-weekly rotation by Ch
 
 **Week 0 (even weeks)**
 - Monday: @l0rd
-- Tuesday: @sparkoo
+- Tuesday: @AObuchow
 - Wednesday: @osslate
 - Thursday: @nickboldt
 - Friday: @amisevsk
