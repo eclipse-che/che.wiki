@@ -2,10 +2,6 @@
 
 Eclipse Che follows a 3-week sprint cycle, with a new minor release after every sprint. We also do a patch releases after the first and second week of every sprint. During the last week of the current sprint, we review and prioritize the backlog to plan the following sprint.
 
-We break the major functionality into epics that have sub-issues which may span many sprints / releases. We do our best to incorporate fully complete features in a single release, but feature complexity often requires that we break functionality across multiple releases (milestones).
-
-The epics and features that roll into a milestone are determined by pull request readiness of the feature at the time a milestone begins. In other words, we only place into a milestone features that are code complete and waiting for master-integration and testing.
-
 Full details of all of the work in a specific release is included in the [release changelog](https://github.com/eclipse/che/releases/latest).
 
 # Current sprint planning
@@ -22,31 +18,36 @@ At any time you can see what is being worked on:
 
 ### Theme: Simple
 
-|         |Feature                                   | ETA      | Owner    |
-|:-------:|------------------------------------------|----------|----------|
-|:ok_hand:|[Git zero config (always use OAuth flow, git push should work out of the box)](https://github.com/eclipse/che/issues/20583)  | 2022 Q3 | @RedHat |
-|:ok_hand:|[Production-ready support for VS Code editor](https://github.com/eclipse/che/issues/20500) | 2022 Q3 | @RedHat |
-|:ok_hand:|[Support inner loop Kubernetes and OpenShift components](https://github.com/eclipse/che/issues/17894) | 2022 Q3 | @RedHat |
-|:ok_hand:|[Decommissioning PostgreSQL database](https://github.com/eclipse/che/issues/21374) | 2022 Q4 | @RedHat |
-|:ok_hand:|[Improve Devfile editing UX](https://github.com/eclipse/che/issues/21606) | 2022 Q4 | @RedHat |
+|         |Feature                                   | ETA      |
+|:-------:|------------------------------------------|----------|
+|:ok_hand:|[Decommissioning PostgreSQL database](https://github.com/eclipse/che/issues/21374) | 2023 Q1 |
+|:ok_hand:|[Improve Devfile editing UX](https://github.com/eclipse/che/issues/21606) | 2023 Q1 |
+|:ok_hand:|[Use container contribution](https://github.com/eclipse/che/issues/21736)| 2023 Q1 |
+|:ok_hand:|[Adding OpenShift events tab at workspace startup](https://github.com/eclipse/che/issues/21825) | 2023 Q1|
+|:ok_hand:|[Retrival of Devfile from Git repos without OAuth support](https://github.com/eclipse/che/issues/21951)| 2023 Q2|
+|:ok_hand:| [Starting a workspace from a Dockerfile](https://github.com/eclipse/che/issues/21187) | 2023 Q2 |
+
 
 ### Theme: Fast
 
-|         |Feature                                   | ETA      | Owner    |
-|:-------:|------------------------------------------|----------|----------|
-|:runner: |[Che browser extension](https://github.com/eclipse/che/issues/11584) | 2022 Q4 | @RedHat |
-|:runner: |[Warn users when they are trying to run a workspace that is likely to fail](https://github.com/eclipse/che/issues/20509) | 2022 Q4 | @RedHat |
-|:runner: |[Support of multiple running workspaces in async mode](https://github.com/eclipse/che/issues/21156) | 2022 Q4 | @RedHat |
+|         |Feature                                   | ETA      |
+|:-------:|------------------------------------------|----------|
+|:runner:| [Che browser extension](https://github.com/eclipse/che/issues/11584) | 2023 Q1 |
 
 
 ### Theme: Cloud Native
 
-|         |Feature                                   | ETA      | Owner    |
-|:-------:|------------------------------------------|----------|----------|
-|:cloud: |[When a devfile is not present use a UDI based dev container](https://github.com/eclipse/che/issues/21340) | 2022 Q3 | @RedHat |
-|:cloud: | [Handle gracefully when an invalid devfile is found in a git repo](https://github.com/eclipse/che/issues/20738) | 2022 Q4 | @RedHat |
-
-
+|         |Feature                                   | ETA      |
+|:-------:|------------------------------------------|----------|
+|:cloud:| [Support "podman run" from within a workspace](https://issues.redhat.com/browse/CRW-3367) | 2023 Q1 |
+|:cloud:|[Universal Developer Image enhancements · Issue #20799 · eclipse/che](https://github.com/eclipse/che/issues/20799)| 2023 Q1 |
+|:cloud:|[Sunset Che Theia as a built-in Che editor](https://github.com/eclipse/che/issues/21771)| 2023 Q1 |
+|:cloud:| [Support for JetBrains Gateway - Remote Development environment](https://issues.redhat.com/browse/CRW-3086) | 2023 Q2 |
+|:cloud:| [Support multi org GitHub enteprise](https://issues.redhat.com/browse/CRW-3464) | 2023 Q2 |
+|:cloud:| [Supporting windows containers](https://issues.redhat.com/browse/CRW-3249) | 2023 Q2 |
+|:cloud:| [Make it possible to run multiple che-server in parallel (safe rolling update)](https://github.com/eclipse/che/issues/7662) | 2023 Q2 |
+|:cloud:| Support rollingupdate for workspace pods | 2023 Q2 |
+|:cloud:|[Support multiple Dev Spaces instances running in one OpenShift cluster](https://issues.redhat.com/browse/CRW-3604)| 2023 Q2 |
 
 # Past Releases
 
