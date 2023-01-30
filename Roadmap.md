@@ -14,7 +14,7 @@ At any time you can see what is being worked on:
 
 # Our plans for the next 3 months
 
-`Updated: August 2022`
+`Updated: January 2023`
 
 ### Theme: Simple
 
