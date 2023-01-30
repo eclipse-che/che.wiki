@@ -40,12 +40,12 @@ At any time you can see what is being worked on:
 |         |Feature                                   | ETA      |
 |:-------:|------------------------------------------|----------|
 |:cloud:| [Support "podman run" from within a workspace](https://issues.redhat.com/browse/CRW-3367) | 2023 Q1 |
-|:cloud:|[Universal Developer Image enhancements · Issue #20799 · eclipse/che](https://github.com/eclipse/che/issues/20799)| 2023 Q1 |
+|:cloud:|[Universal Developer Image enhancements](https://github.com/eclipse/che/issues/20799)| 2023 Q1 |
 |:cloud:|[Sunset Che Theia as a built-in Che editor](https://github.com/eclipse/che/issues/21771)| 2023 Q1 |
-|:cloud:| [Support for JetBrains Gateway - Remote Development environment](https://issues.redhat.com/browse/CRW-3086) | 2023 Q2 |
+|:cloud:| [Support for JetBrains Gateway](https://issues.redhat.com/browse/CRW-3086) | 2023 Q2 |
 |:cloud:| [Support multi org GitHub enteprise](https://issues.redhat.com/browse/CRW-3464) | 2023 Q2 |
 |:cloud:| [Supporting windows containers](https://issues.redhat.com/browse/CRW-3249) | 2023 Q2 |
-|:cloud:| [Make it possible to run multiple che-server in parallel (safe rolling update)](https://github.com/eclipse/che/issues/7662) | 2023 Q2 |
+|:cloud:| [Make it possible to run multiple che-server in parallel](https://github.com/eclipse/che/issues/7662) | 2023 Q2 |
 |:cloud:| Support rollingupdate for workspace pods | 2023 Q2 |
 |:cloud:|[Support multiple Dev Spaces instances running in one OpenShift cluster](https://issues.redhat.com/browse/CRW-3604)| 2023 Q2 |
 
