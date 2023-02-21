@@ -18,6 +18,14 @@ The next Che dev meeting will take place on January 16th. You are welcome to add
 
 See [Previous meeting archives](https://drive.google.com/drive/u/1/folders/1C6R5TBPwW2FOa7OiXb6almmwv8uCpfsr)
 
+# 20-February-2023
+
+# Agenda
+
+1. Moderators for 2023 - https://docs.google.com/spreadsheets/d/1qw2ZxFSKmx7cnyAIB-ejrGVhlwRy-lVDudYQIAml_QM/edit#gid=0 - Ilya
+
+* Recording & minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vQ3dbGixI_C4nCCw-X8BgFTTpRb0MGvdO5_0HOyhnkNYqsEa1V5e53JJqVibP_kLrGnIcgv_2SgtUjC/pub)
+
 # 22-August-2022
 
 # Agenda
