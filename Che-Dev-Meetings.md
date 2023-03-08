@@ -24,7 +24,7 @@ See [Previous meeting archives](https://drive.google.com/drive/u/1/folders/1C6R5
 
 1. Moderators for 2023 - https://docs.google.com/spreadsheets/d/1qw2ZxFSKmx7cnyAIB-ejrGVhlwRy-lVDudYQIAml_QM/edit#gid=0 - Ilya
 
-* Recording & minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vQ3dbGixI_C4nCCw-X8BgFTTpRb0MGvdO5_0HOyhnkNYqsEa1V5e53JJqVibP_kLrGnIcgv_2SgtUjC/pub)
+* Recording & minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vTWW1yaZDmoThlW3MTjhaKTUDz-d3RAEaOIUC_ADDHC7JsuWT1n_zlKnp5kH57XKugc5AWAvJOHhu1x/pub)
 
 # 22-August-2022
 
