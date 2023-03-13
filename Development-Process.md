@@ -18,7 +18,7 @@ There are six roles that define responsibilities for managing our process:
     Maintainers:
     * Server: [eclipse/che CODEOWNERS](https://github.com/eclipse-che/che-server/blob/main/.github/CODEOWNERS)
     * Dashboard: [eclipse/che CODEOWNERS](https://github.com/eclipse-che/che-dashboard/blob/main/.github/CODEOWNERS)
-    * QE: [eclipse/che CODEOWNERS](https://github.com/eclipse/che/blob/master/.github/CODEOWNERS)
+    * QE: [eclipse/che CODEOWNERS](https://github.com/eclipse/che/blob/main/.github/CODEOWNERS)
     * Chectl: [che-incubator/chectl CODEOWNERS](https://github.com/che-incubator/chectl/blob/main/.github/CODEOWNERS)
     * Docs: [eclipse/che-docs CODEOWNERS](https://github.com/eclipse-che/che-docs/blob/main/.github/CODEOWNERS)
     * Plugin registry: [eclipse/che-plugin-registry CODEOWNERS](https://github.com/eclipse-che/che-plugin-registry/blob/main/.github/CODEOWNERS)
@@ -46,7 +46,7 @@ We make commitments for the current milestone in a two-week sprint. While workin
 # Release
 A release is performed at the end of each sprint. The release procedure is automated as part of the CI/CD pipeline. We Docker to build and tag images.
 
-During release we create a release branch from main where the release is performed. This allows us to apply bugfixes if needed, without freezing the master branch and preventing developers from merging new changes. 
+During release we create a release branch from main where the release is performed. This allows us to apply bugfixes if needed, without freezing the main branch and preventing developers from merging new changes. 
 
 If a bugfix release is needed, we reuse the appropriate release branch.
  
