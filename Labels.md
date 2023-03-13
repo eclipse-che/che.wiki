@@ -75,20 +75,13 @@ Issues related to a specific functional area of Che (e.g. che-server, dashboard,
 ### [Team Assignments](https://github.com/eclipse/che/labels?q=team)
 | Label        | Description
 | ------------ |-------------
-| `team/controller` | Issue to be taken by the Controller team
-| `team/deploy` | Issue to be taken by the Deploy team
-| `team/devex` | Issue to be taken by the Devex team
-| `team/doc` | Issue to be taken by the Documentation team.
-| `team/editors` | Issue to be taken by the Editors team.
-| `team/hosted-che` | Issue to be taken by the Hosted Che team.
-| `team/platform` | Issue to be taken by the Platform team.
-| `team/plugins` | Issue to be taken by the Plugins team.
-| `team/che-qe` | Issue to be taken by the QE development team.
+| `team/A` | Issue to be taken by Team A
+| `team/B` | Issue to be taken by Team B
 
 ### [Pull Request Target](https://github.com/eclipse/che/labels?q=target)
 | Label        | Description
 | ------------ |-------------
-| `target/branch` | Indicates that a PR will be merged into a branch other than master. When merging to master branch `target/` label should not be used as it is an assume default target for most PRs.
+| `target/branch` | Indicates that a PR will be merged into a branch other than main. When merging to main branch `target/` label should not be used as it is an assume default target for most PRs.
 
 ### [Test failures](https://github.com/eclipse/che/labels?q=selenium)
 | Label        | Description
