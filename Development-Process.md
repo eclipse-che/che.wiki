@@ -16,15 +16,15 @@ There are six roles that define responsibilities for managing our process:
 5. **Maintainers**: Responsible for managing issue backlog, ensuring long term code quality for a product area, ensures that our PR process is followed, and provides technical decision making on areas where consensus does not exist. Maintainers are responsible for periodically reviewing the open PRs and issue backlog for their product area to ensure that the PR reviewer list is complete, issues are ordered properly in the backlog, and that reviewers are providing substantive reviews. Maintainers need to do the scheduling and the communication of the PR’s review - this would provide in less than 3 business days. Maintainer usually listed as a [CODEOWNER](https://help.github.com/articles/about-codeowners/) of particular area and included to PR Reviewer list by default.
 
     Maintainers:
-    * Server: [eclipse/che CODEOWNERS](https://github.com/eclipse-che/che-server/blob/main/.github/CODEOWNERS)
-    * Dashboard: [eclipse/che CODEOWNERS](https://github.com/eclipse-che/che-dashboard/blob/main/.github/CODEOWNERS)
+    * Server: [eclipse-che/che-server CODEOWNERS](https://github.com/eclipse-che/che-server/blob/main/.github/CODEOWNERS)
+    * Dashboard: [eclipse-che/che-dashboard CODEOWNERS](https://github.com/eclipse-che/che-dashboard/blob/main/.github/CODEOWNERS)
     * QE: [eclipse/che CODEOWNERS](https://github.com/eclipse/che/blob/main/.github/CODEOWNERS)
     * Chectl: [che-incubator/chectl CODEOWNERS](https://github.com/che-incubator/chectl/blob/main/.github/CODEOWNERS)
-    * Docs: [eclipse/che-docs CODEOWNERS](https://github.com/eclipse-che/che-docs/blob/main/.github/CODEOWNERS)
-    * Plugin registry: [eclipse/che-plugin-registry CODEOWNERS](https://github.com/eclipse-che/che-plugin-registry/blob/main/.github/CODEOWNERS)
-    * Devfile registry: [eclipse/che-devfile-registry  CODEOWNERS](https://github.com/eclipse-che/che-devfile-registry/blob/main/.github/CODEOWNERS)
-    * Che operator: [eclipse/che-operator CODEOWNERS](https://github.com/eclipse-che/che-operator/blob/main/.github/CODEOWNERS)
-    * Machine exec [eclipse/che-machine-exec CODEOWNERS](https://github.com/eclipse-che/che-machine-exec/blob/main/.github/CODEOWNERS)
+    * Docs: [eclipse-che/che-docs CODEOWNERS](https://github.com/eclipse-che/che-docs/blob/main/.github/CODEOWNERS)
+    * Plugin registry: [eclipse-che/che-plugin-registry CODEOWNERS](https://github.com/eclipse-che/che-plugin-registry/blob/main/.github/CODEOWNERS)
+    * Devfile registry: [eclipse-che/che-devfile-registry  CODEOWNERS](https://github.com/eclipse-che/che-devfile-registry/blob/main/.github/CODEOWNERS)
+    * Che operator: [eclipse-che/che-operator CODEOWNERS](https://github.com/eclipse-che/che-operator/blob/main/.github/CODEOWNERS)
+    * Machine exec [eclipse-che/che-machine-exec CODEOWNERS](https://github.com/eclipse-che/che-machine-exec/blob/main/.github/CODEOWNERS)
 
     If the pull request is from a contributor without merge rights, the maintainer will perform the merge. 
 
