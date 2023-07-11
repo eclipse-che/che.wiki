@@ -39,6 +39,7 @@ At any time you can see what is being worked on:
 |:cloud:| [Support for JetBrains Gateway - Remote Development environment](https://issues.redhat.com/browse/CRW-3398)|2023 Q3|
 |:cloud:| [Ability to run "docker in docker"](https://github.com/eclipse/che/issues/20227)|2023 Q3|
 |:cloud:| [Universal Developer Image enhancements](https://github.com/eclipse/che/issues/20799)|2023 Q3|
+|:cloud:| [Use of "registry.devfile.io" devfile registry](https://github.com/eclipse/che/issues/20251)|2023 Q3|
 |:cloud:| [Debugging the .NET sample with UDI doesn't work (it works with a custom image)](https://issues.redhat.com/browse/CRW-3563)|???? ??|
 |:cloud:| [Kubeconfig is lost intermittently, resulting in wrong OCP user being used](https://issues.redhat.com/browse/CRW-4332)|2023 Q3|
 |:cloud:| [Review / Improve Developer Sandbox workspaces metrics]()| ???? ?? |
