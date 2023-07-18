@@ -24,7 +24,7 @@ See [Previous meeting archives](https://drive.google.com/drive/u/1/folders/1C6R5
 
 1. Try in Dev Spaces Web Extension Introduction & Demo [Slides](https://www.google.com/url?q=https://docs.google.com/presentation/d/e/2PACX-1vRIxzqD5mbAbMJXAdHKUsMi7Ax2PaYuhkwYddkmXq0s2zsU6Ryt0tVXzf1ns_42jC2WQsT3Dl-No74F/pub?start%3Dfalse%26loop%3Dfalse%26delayms%3D3000&sa=D&source=editors&ust=1689668149050622&usg=AOvVaw1A8kxHRWjD8QNQeYOK-F0G) - David
 
-* Recording & minutes:  [Google doc](https://docs.google.com/document/d/e/2PACX-1vTWW1yaZDmoThlW3MTjhaKTUDz-d3RAEaOIUC_ADDHC7JsuWT1n_zlKnp5kH57XKugc5AWAvJOHhu1x/pub)
+* Recording & minutes:  [Google doc](https://docs.google.com/document/u/1/d/e/2PACX-1vSrklLdK28wWTFV18YFDWTSnFDFGLRN1-GA0r6vDmqayVsrFwZ7iBTbxij0cS9npy-dKD32pfYyqmti/pub)
 
 # 20-February-2023
 
