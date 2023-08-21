@@ -12,7 +12,7 @@ We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://
 A topic received after that time will be moved to the next meeting.
 
 ## Next meeting
-The next Che dev meeting will take place on August 21st. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing). Remember: no topics, no call.
+The next Che dev meeting will take place on September 18th. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing). Remember: no topics, no call.
 
 ## Previous meetings
 
