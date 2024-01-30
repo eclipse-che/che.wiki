@@ -38,8 +38,8 @@ The curator changes every day. We are currently doing a bi-weekly rotation by Ch
 - Monday: @ibuziuk
 - Tuesday: @dkwon17
 - Wednesday: @dmytro-ndp
-- Thursday: @ScrewTSW
-- Friday: @Kasturi1820
+- Thursday: @svor
+- Friday: @akurinnoy
 
 Join Eclipse Cloud Dev Tools Working Group on [Slack](https://communityinviter.com/apps/ecd-tools/join-the-community).
 You can request to be added to the curators list on the [#forum-che](https://ecd-tools.slack.com/archives/C05SD64M85R) or by sending an email to the che-dev@eclipse.org mailing list.
