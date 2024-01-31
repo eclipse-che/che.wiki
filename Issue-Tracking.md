@@ -28,11 +28,11 @@ At the end of their working day the curator reports the triage summary in the [E
 The curator changes every day. We are currently doing a bi-weekly rotation by Che teams:
 
 **Week 0 (even weeks)**
-- Monday: @l0rd
+- Monday: @RomanNikitenko
 - Tuesday: @AObuchow
 - Wednesday: @deerskindoll
-- Thursday: @nickboldt
-- Friday: @amisevsk
+- Thursday: @SDawley
+- Friday: @mkuznyetsov
 
 **Week 1 (odd weeks)**
 - Monday: @ibuziuk
