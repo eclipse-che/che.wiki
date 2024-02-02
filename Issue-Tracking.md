@@ -21,7 +21,7 @@ All issues labelled [*status/need-triage*](https://github.com/eclipse/che/labels
 
 Once the triage is done the curator removes the label [*status/need-triage*](https://github.com/eclipse/che/labels/status%2Fneed-triage).
 
-At the end of their working day the curator reports the triage summary in the [Eclipse Che mattermost channel](https://mattermost.eclipse.org/eclipse/channels/eclipse-che). 
+At the end of their working day, the curator reports the triage summary in the [#forum-che](https://ecd-tools.slack.com/archives/C05SD64M85R) Slack channel. 
 
 ### Triage curators
 
