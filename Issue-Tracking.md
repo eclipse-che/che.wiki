@@ -57,7 +57,4 @@ We should look for:
 * [Issues waiting for analysis](https://github.com/eclipse/che/issues?q=is%3Aopen+is%3Aissue+label%3Astatus%2Fanalyzing)
 
 **Should the curator try to reproduce all the issues?**
-The curator doesn’t have the time to reproduce every issue. If reproducing an issue takes more than 15 min they should delegate it to a team. This is done through proper issue labeling, including: areas, “status/analyzing”, and assigning it to the corresponding team lead.
-
-**Should the curator set the issue milestone?**
-The curator should not set the issue milestone but, if the issue is a blocker, it *must* be part of the current milestone. If it’s a P1 or P2 the milestone will depend on the corresponding team's bandwidth and on the risk of regressions. If the curator is not able to determine if an issue is a blocker or not they should (ask @l0rd, @davidfestal @benoitf).
+The curator doesn’t have the time to reproduce every issue. If reproducing an issue takes more than 15 min they should delegate it. This is done through proper issue labeling, including: areas, “status/analyzing”.
