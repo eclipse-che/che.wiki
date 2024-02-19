@@ -1,5 +1,5 @@
 ## Purpose and Audience ##
-These conference calls are meant for the Che adopters and contributors to chat about some project development details (can be planning, concerns, or more technical details). The goal is to better synchronize and organize the efforts of the various contributors in order to make Che better.
+These conference calls are meant for the Che adopters and contributors to chat about some project development details (can be planning, concerns, or more technical details). The goal is to better synchronize and organize the efforts of the various contributors to make Che better.
 
 It's open to anyone interested. You don't need to have a long history with Che to attend the talk, listen, and ask relevant questions.
 
@@ -8,11 +8,11 @@ These meetings take place every [third Monday of the month at 7:30 AM PST](https
 
 ## Cancellation Policy ##
 We really appreciate the time of all participants, so we cancel the meeting when there are no topics in our agenda.  
-We ask you provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
+We ask you to provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
 A topic received after that time will be moved to the next meeting.
 
 ## Next meeting
-The next Che dev meeting will take place on February 19th. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing). Remember: no topics, no call.
+The next Che dev meeting will take place on March 18th. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing). Remember: no topics, no call.
 
 ## Previous meetings
 
