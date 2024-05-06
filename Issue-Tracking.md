@@ -17,7 +17,9 @@ All issues labelled [*status/need-triage*](https://github.com/eclipse/che/labels
     - if the issue is a bug, it is **reproducible**
 2. Add the [severity label](https://github.com/eclipse/che/wiki/Labels#bug-severities)
 3. Add the [area label](https://github.com/eclipse/che/wiki/Labels#areas)
-4. If appropriate set the label **[good first issue](https://github.com/eclipse/che/labels/good%20first%20issue)**
+4. Add the [team assignments label](https://github.com/eclipse-che/che/wiki/Labels#team-assignments)
+5. Add the issue to a [team backlog project](https://github.com/orgs/eclipse-che/projects?query=is%3Aopen)
+6. If appropriate set the label **[good first issue](https://github.com/eclipse/che/labels/good%20first%20issue)**
 
 Once the triage is done the curator removes the label [*status/need-triage*](https://github.com/eclipse/che/labels/status%2Fneed-triage).
 
