@@ -1,8 +1,8 @@
 # Eclipse Che development life cycle
 
-Eclipse Che follows a 2-week sprint cycle, with a new minor release after every sprint. We also do a patch releases after the first week of every sprint. During the last week of the current sprint, we review and prioritize the backlog to plan the following sprint.
+Eclipse Che follows a 3-week sprint cycle, with a new minor release after every sprint. During the last week of the current sprint, we review and prioritize the backlog to plan the following sprint.
 
-Full details of all of the work in a specific release is included in the [release changelog](https://github.com/eclipse/che/releases/latest).
+Full details of all of the work in a specific release are included in the [release changelog](https://github.com/eclipse/che/releases/latest).
 
 # Current sprint planning
 
