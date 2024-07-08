@@ -20,6 +20,7 @@ The corresponding issues appear in the [Contribute](https://github.com/eclipse/c
 | `kind/question`| Questions that haven't been identified as being feature requests or bugs.
 | `kind/enhancement`| A feature request - must adhere to the feature request template.
 | `kind/epic`| A long-lived, PM-driven feature request. Must include a checklist of items that must be completed, which can reference enhancements or bugs.
+| `kind/story`| A description of a feature or functionality desired in the project written from the perspective of the end user (e.g. as a user...), focusing on what they want to achieve and why it's important to them.
 | `kind/bug`| Outline of a bug - must adhere to the bug report template. If a bug is identified during a question investigation a new issue can be created for the bug and the question closed.
 | `kind/task`| Internal things, technical debt, and to-do tasks to be performed.
 | `kind/docs`| A work item tied to documentation.
