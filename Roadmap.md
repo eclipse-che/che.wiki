@@ -7,7 +7,7 @@ Full details of all of the work in a specific release are included in the [relea
 # Current sprint planning
 
 At any time you can see what is being worked on:
-- See [high level planning per sprint per team](https://github.com/eclipse/che/projects?query=is%3Aopen)
+- See [high level planning per sprint per team](https://github.com/orgs/eclipse-che/projects)
 - See [issues in the current sprint](https://github.com/eclipse/che/labels/sprint%2Fcurrent).
 - See [issues planned for the following sprint](https://github.com/eclipse/che/labels/sprint%2Fnext).
 - See epics with ETA [3 months](https://github.com/eclipse/che/labels/roadmap%2F3-months), [6 months](https://github.com/eclipse/che/labels/roadmap%2F6-months) and [12 months](https://github.com/eclipse/che/labels/roadmap%2F1-year)
