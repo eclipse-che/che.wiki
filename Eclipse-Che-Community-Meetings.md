@@ -4,7 +4,9 @@ These conference calls are meant for the Eclipse Che adopters and contributors t
 It's open to anyone interested. You don't need to have a long history with Eclipse Che to attend the talk, listen, and ask relevant questions.
 
 ## When and Where ##
-These meetings take place every [third Monday of the month at 7:30 AM PST](https://www.wolframalpha.com/input?i=third+Monday+of+the+month+7%3A30+AM+PST) (it's 4:30 PM CEST). You can be part of the meeting (mic + chat + video cam) with [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). ()
+Starting from August 2024, we are switching to the on-demand schedule. To request a Community meeting create a GitHub [issue](https://github.com/eclipse-che/che/issues) with the `[Community Meeting Month-Year]`
+
+These meetings take place [the third Monday of the month at 7:30 AM PST](https://www.wolframalpha.com/input?i=third+Monday+of+the+month+7%3A30+AM+PST) (it's 4:30 PM CEST). You can be part of the meeting (mic + chat + video cam) with [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). 
 
 ## Cancellation Policy ##
 
@@ -13,7 +15,7 @@ We ask you to provide your topic for discussion till [Monday, 3:00 AM PST](https
 A topic received after that time will be moved to the next meeting.
 
 ## Next meeting
-The next Che dev meeting will take place on April 15th. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing). Remember: no topics, no call.
+To request a Community meeting create a GitHub [issue](https://github.com/eclipse-che/che/issues) with the `[Community Meeting Month-Year]` title, and we are going to schedule a call on [the third Monday of the month at 7:30 AM PST](https://www.wolframalpha.com/input?i=third+Monday+of+the+month+7%3A30+AM+PST) (it's 4:30 PM CEST) with [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). 
 
 ## Previous Meetings
 
