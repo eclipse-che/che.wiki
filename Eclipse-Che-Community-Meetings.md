@@ -4,18 +4,14 @@ These conference calls are meant for the Eclipse Che adopters and contributors t
 It's open to anyone interested. You don't need to have a long history with Eclipse Che to attend the talk, listen, and ask relevant questions.
 
 ## When and Where ##
-Starting from August 2024, we are switching to the on-demand schedule. To request a Community meeting create a GitHub [issue](https://github.com/eclipse-che/che/issues) with the `[Community Meeting Month-Year]`
-
-These meetings take place [the third Monday of the month at 7:30 AM PST](https://www.wolframalpha.com/input?i=third+Monday+of+the+month+7%3A30+AM+PST) (it's 4:30 PM CEST). You can be part of the meeting (mic + chat + video cam) with [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). 
+Starting from August 2024, we are switching to the on-demand schedule. To request a Community meeting create a GitHub [issue](https://github.com/eclipse-che/che/issues) with the `[Community Meeting Month-Year]` title, and we are going to schedule a call on [the third Monday of the month at 7:30 AM PST](https://www.wolframalpha.com/input?i=third+Monday+of+the+month+7%3A30+AM+PST) (it's 4:30 PM CEST) on [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). 
 
 ## Cancellation Policy ##
 
-We really appreciate the time of all participants, so we cancel the meeting when there are no topics in our agenda.  
-We ask you to provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
-A topic received after that time will be moved to the next meeting.
+We appreciate the time of all participants, hence it was decided to switch to the on-demand schedule starting from August 2024. If there is no dedicated GitHub [issue](https://github.com/eclipse-che/che/issues) with the `[Community Meeting Month-Year]` title and agenda details the Eclipse Che Community Meeting will not be scheduled.
 
 ## Next meeting
-To request a Community meeting create a GitHub [issue](https://github.com/eclipse-che/che/issues) with the `[Community Meeting Month-Year]` title, and we are going to schedule a call on [the third Monday of the month at 7:30 AM PST](https://www.wolframalpha.com/input?i=third+Monday+of+the+month+7%3A30+AM+PST) (it's 4:30 PM CEST) with [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). 
+To request a Community meeting create a GitHub [issue](https://github.com/eclipse-che/che/issues) with the `[Community Meeting Month-Year]` title, and we are going to schedule a call on [the third Monday of the month at 7:30 AM PST](https://www.wolframalpha.com/input?i=third+Monday+of+the+month+7%3A30+AM+PST) (it's 4:30 PM CEST) with Eclipse [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). 
 
 ## Previous Meetings
 
