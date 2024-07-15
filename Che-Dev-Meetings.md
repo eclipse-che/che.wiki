@@ -1,12 +1,13 @@
 ## Purpose and Audience ##
-These conference calls are meant for the Che adopters and contributors to chat about some project development details (can be planning, concerns, or more technical details). The goal is to better synchronize and organize the efforts of the various contributors to make Che better.
+These conference calls are meant for the Eclipse Che adopters and contributors to chat about some project development details (can be planning, concerns, or more technical information). The goal is to synchronize and organize the efforts of the various contributors to make Eclipse Che better.
 
-It's open to anyone interested. You don't need to have a long history with Che to attend the talk, listen, and ask relevant questions.
+It's open to anyone interested. You don't need to have a long history with Eclipse Che to attend the talk, listen, and ask relevant questions.
 
 ## When and Where ##
-These meetings take place every [third Monday of the month at 7:30 AM PST](https://www.wolframalpha.com/input?i=third+Monday+of+the+month+7%3A30+AM+PST) (it's 4:30 PM CEST). You can be part of the meeting (mic + chat + video cam) with [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). Please reach [mario](https://mattermost.eclipse.org/eclipse/messages/@mario) in Mattermost to be added to the calendar event. [ical](https://calendar.google.com/calendar/ical/c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com/public/basic.ics)
+These meetings take place every [third Monday of the month at 7:30 AM PST](https://www.wolframalpha.com/input?i=third+Monday+of+the+month+7%3A30+AM+PST) (it's 4:30 PM CEST). You can be part of the meeting (mic + chat + video cam) with [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). The event is available in the Eclipse Cloud Dev Tools Community calendar [link](https://calendar.google.com/calendar/embed?src=c_atlvn0hqrerh0bnr4ag25tpm8g%40group.calendar.google.com). ()
 
 ## Cancellation Policy ##
+
 We really appreciate the time of all participants, so we cancel the meeting when there are no topics in our agenda.  
 We ask you to provide your topic for discussion till [Monday, 3:00 AM PST](https://www.wolframalpha.com/input/?i=Monday+3%3A00+AM+PST) (it's 12:00 PM CEST).  
 A topic received after that time will be moved to the next meeting.
@@ -14,7 +15,7 @@ A topic received after that time will be moved to the next meeting.
 ## Next meeting
 The next Che dev meeting will take place on April 15th. You are welcome to add the topics you would like to discuss or propose a demo during the call: [Google Doc](https://docs.google.com/document/d/1ZTdQ_RAb0KyUAKH1stwqVTW3hnj5pTDMTzXujldEZGE/edit?usp=sharing). Remember: no topics, no call.
 
-## Previous meetings
+## Previous Meetings
 
 See [Previous meeting archives](https://drive.google.com/drive/u/1/folders/1C6R5TBPwW2FOa7OiXb6almmwv8uCpfsr)
 
