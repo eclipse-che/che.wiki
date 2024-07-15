@@ -6,8 +6,8 @@
 * [Development Process](https://github.com/eclipse/che/wiki/Development-Process)
 
 **Community**
+* [Community Calls](https://github.com/eclipse-che/che/wiki/Eclipse-Che-Community-Meetings)
 * [Conferences, Events and Meetups](https://github.com/eclipse/che/wiki/Conferences,-Events-and-Meetups)
-* [Community Calls](https://github.com/eclipse/che/wiki/Che-Dev-Meetings)
 * [Running Community Calls](https://github.com/eclipse/che/wiki/Che-Dev-Meetings-hygiene)
 
 **Contributing**
