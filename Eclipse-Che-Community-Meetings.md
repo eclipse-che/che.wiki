@@ -4,7 +4,7 @@ These conference calls are meant for the Eclipse Che adopters and contributors t
 It's open to anyone interested. You don't need to have a long history with Eclipse Che to attend the talk, listen, and ask relevant questions.
 
 ## When and Where ##
-Starting from August 2024, we are switching to the on-demand schedule. To request a Community meeting create a GitHub [issue](https://github.com/eclipse-che/che/issues) with the `[Community Meeting Month-Year]` title, and we are going to schedule a call on [the third Monday of the month at 7:30 AM PST](https://www.wolframalpha.com/input?i=third+Monday+of+the+month+7%3A30+AM+PST) (it's 4:30 PM CEST) on [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). 
+Starting from August 2024, we are switching to the on-demand schedule. To request a Community meeting create a GitHub [issue](https://github.com/eclipse-che/che/issues) with the `[Community Meeting Month-Year]` title and agenda in the description, and we are going to schedule a call on [the third Monday of the month at 7:30 AM PST](https://www.wolframalpha.com/input?i=third+Monday+of+the+month+7%3A30+AM+PST) (it's 4:30 PM CEST) on [Zoom](https://eclipse.zoom.us/j/84820792547?pwd=R201L1hmMTNucmV5UTgrcC8vRFozUT09). 
 
 ## Cancellation Policy ##
 
