@@ -4,6 +4,10 @@ Want to present Eclipse Che at agile, developer, and DevOps conferences? Add you
 
 Upcoming opportunities to meet the Eclipse Che community during conferences, events and meetups.
 
+## 2025
+
+## 2024
+
 [OCX 2024](https://www.ocxconf.org/event/778b82cc-6834-48a4-a58e-f883c5a7b8c9/summary) _Mainz, Germany_ - **October 22-24, 2024**
 - **[Crafting a Cloud Development Environment with Eclipse Che and Personal AI Assistants
 ](https://www.ocxconf.org/event/778b82cc-6834-48a4-a58e-f883c5a7b8c9/websitePage:26bc9d91-446a-49e1-9f08-8fcc4680073e?session=fe91fa43-dc61-4f6b-a76a-95fa657819c8&shareLink=true)** - Ilya Buziuk, Manuel Hahn [video](https://www.youtube.com/watch?v=bMS9rO3gkr0)
