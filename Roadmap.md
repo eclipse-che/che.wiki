@@ -12,7 +12,13 @@ At any time you can see what is being worked on:
 - See [issues planned for the following sprint](https://github.com/eclipse/che/labels/sprint%2Fnext).
 - See epics with ETA [3 months](https://github.com/eclipse/che/labels/roadmap%2F3-months), [6 months](https://github.com/eclipse/che/labels/roadmap%2F6-months) and [12 months](https://github.com/eclipse/che/labels/roadmap%2F1-year)
 
-# Our plans for the next 3 months
+# Our plans for the next 6 months
+
+`Updated: August 2026`
+
+### Agent Sandbox
+
+Eclipse Che integration with Agent Sandbox - https://github.com/eclipse-che/che/issues/23921
 
 `Updated: July 2023`
 
@@ -49,4 +55,4 @@ At any time you can see what is being worked on:
 
 # Past Releases
 
-A new Che stable version is released every 2 weeks. The full list as well as the details of every single releases is available [on the GitHub release page](https://github.com/eclipse/che/releases/latest).
+A new Che stable version is released every 3 weeks. The full list as well as the details of every single release are available [on the GitHub release page](https://github.com/eclipse/che/releases/latest).
