@@ -33,7 +33,7 @@ The curator changes every day. We are currently doing a bi-weekly rotation by Ch
 - Monday: @RomanNikitenko
 - Tuesday: @tolusha
 - Wednesday: @rgrunber
-- Thursday: @SDawley
+- Thursday: @btjd
 - Friday: @mkuznyetsov
 
 **Week 1 (odd weeks)**
